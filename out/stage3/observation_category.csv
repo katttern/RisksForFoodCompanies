@@ -1,0 +1,921 @@
+﻿Company,Year,Risk Category,Present,Mentions,Word Count,Mentions per 1000 words
+CAG,2021,Macroeconomic and Market Conditions,1,15,7737,1.939
+CAG,2021,Commodity and Input Prices,1,29,7737,3.748
+CAG,2021,Competition,1,24,7737,3.102
+CAG,2021,"Customers, Retail and Distribution Channels",1,15,7737,1.939
+CAG,2021,Consumer Preferences and Health Trends,1,6,7737,0.775
+CAG,2021,Reputation and Brand,1,13,7737,1.68
+CAG,2021,Regulation and Legal,1,29,7737,3.748
+CAG,2021,Tax,1,1,7737,0.129
+CAG,2021,Cybersecurity and Data Privacy,1,22,7737,2.843
+CAG,2021,AI and Technological Change,1,1,7737,0.129
+CAG,2021,Intellectual Property,1,15,7737,1.939
+CAG,2021,Geopolitics,1,1,7737,0.129
+CAG,2021,Trade,1,4,7737,0.517
+CAG,2021,Climate and Environment,1,14,7737,1.809
+CAG,2021,Operations and Supply Chain,1,34,7737,4.394
+CAG,2021,"Product Safety, Quality and Liability",1,10,7737,1.292
+CAG,2021,Agricultural and Biological Hazards,1,4,7737,0.517
+CAG,2021,Financial Resilience,1,41,7737,5.299
+CAG,2021,Strategic Transactions and Transformation,1,39,7737,5.041
+CAG,2021,Human Capital and Labor,1,16,7737,2.068
+CAG,2021,Pandemics and Public Health,1,15,7737,1.939
+CAG,2021,Governance and Shareholder Structure,1,1,7737,0.129
+CAG,2021,Human Rights and Social Issues,0,0,7737,0.0
+CAG,2022,Macroeconomic and Market Conditions,1,20,8524,2.346
+CAG,2022,Commodity and Input Prices,1,32,8524,3.754
+CAG,2022,Competition,1,25,8524,2.933
+CAG,2022,"Customers, Retail and Distribution Channels",1,15,8524,1.76
+CAG,2022,Consumer Preferences and Health Trends,1,7,8524,0.821
+CAG,2022,Reputation and Brand,1,14,8524,1.642
+CAG,2022,Regulation and Legal,1,33,8524,3.871
+CAG,2022,Tax,1,1,8524,0.117
+CAG,2022,Cybersecurity and Data Privacy,1,24,8524,2.816
+CAG,2022,AI and Technological Change,1,3,8524,0.352
+CAG,2022,Intellectual Property,1,15,8524,1.76
+CAG,2022,Geopolitics,1,9,8524,1.056
+CAG,2022,Trade,1,7,8524,0.821
+CAG,2022,Climate and Environment,1,17,8524,1.994
+CAG,2022,Operations and Supply Chain,1,44,8524,5.162
+CAG,2022,"Product Safety, Quality and Liability",1,10,8524,1.173
+CAG,2022,Agricultural and Biological Hazards,1,4,8524,0.469
+CAG,2022,Financial Resilience,1,41,8524,4.81
+CAG,2022,Strategic Transactions and Transformation,1,41,8524,4.81
+CAG,2022,Human Capital and Labor,1,17,8524,1.994
+CAG,2022,Pandemics and Public Health,1,16,8524,1.877
+CAG,2022,Governance and Shareholder Structure,1,1,8524,0.117
+CAG,2022,Human Rights and Social Issues,0,0,8524,0.0
+CAG,2023,Macroeconomic and Market Conditions,1,27,8963,3.012
+CAG,2023,Commodity and Input Prices,1,35,8963,3.905
+CAG,2023,Competition,1,26,8963,2.901
+CAG,2023,"Customers, Retail and Distribution Channels",1,12,8963,1.339
+CAG,2023,Consumer Preferences and Health Trends,1,11,8963,1.227
+CAG,2023,Reputation and Brand,1,16,8963,1.785
+CAG,2023,Regulation and Legal,1,42,8963,4.686
+CAG,2023,Tax,1,4,8963,0.446
+CAG,2023,Cybersecurity and Data Privacy,1,26,8963,2.901
+CAG,2023,AI and Technological Change,1,3,8963,0.335
+CAG,2023,Intellectual Property,1,14,8963,1.562
+CAG,2023,Geopolitics,1,9,8963,1.004
+CAG,2023,Trade,1,7,8963,0.781
+CAG,2023,Climate and Environment,1,21,8963,2.343
+CAG,2023,Operations and Supply Chain,1,49,8963,5.467
+CAG,2023,"Product Safety, Quality and Liability",1,15,8963,1.674
+CAG,2023,Agricultural and Biological Hazards,1,4,8963,0.446
+CAG,2023,Financial Resilience,1,41,8963,4.574
+CAG,2023,Strategic Transactions and Transformation,1,27,8963,3.012
+CAG,2023,Human Capital and Labor,1,19,8963,2.12
+CAG,2023,Pandemics and Public Health,1,3,8963,0.335
+CAG,2023,Governance and Shareholder Structure,1,1,8963,0.112
+CAG,2023,Human Rights and Social Issues,1,3,8963,0.335
+CAG,2024,Macroeconomic and Market Conditions,1,27,9438,2.861
+CAG,2024,Commodity and Input Prices,1,36,9438,3.814
+CAG,2024,Competition,1,29,9438,3.073
+CAG,2024,"Customers, Retail and Distribution Channels",1,13,9438,1.377
+CAG,2024,Consumer Preferences and Health Trends,1,13,9438,1.377
+CAG,2024,Reputation and Brand,1,17,9438,1.801
+CAG,2024,Regulation and Legal,1,42,9438,4.45
+CAG,2024,Tax,1,1,9438,0.106
+CAG,2024,Cybersecurity and Data Privacy,1,33,9438,3.497
+CAG,2024,AI and Technological Change,1,7,9438,0.742
+CAG,2024,Intellectual Property,1,15,9438,1.589
+CAG,2024,Geopolitics,1,9,9438,0.954
+CAG,2024,Trade,1,7,9438,0.742
+CAG,2024,Climate and Environment,1,21,9438,2.225
+CAG,2024,Operations and Supply Chain,1,52,9438,5.51
+CAG,2024,"Product Safety, Quality and Liability",1,17,9438,1.801
+CAG,2024,Agricultural and Biological Hazards,1,6,9438,0.636
+CAG,2024,Financial Resilience,1,45,9438,4.768
+CAG,2024,Strategic Transactions and Transformation,1,24,9438,2.543
+CAG,2024,Human Capital and Labor,1,19,9438,2.013
+CAG,2024,Pandemics and Public Health,1,3,9438,0.318
+CAG,2024,Governance and Shareholder Structure,1,1,9438,0.106
+CAG,2024,Human Rights and Social Issues,1,3,9438,0.318
+CAG,2025,Macroeconomic and Market Conditions,1,28,9887,2.832
+CAG,2025,Commodity and Input Prices,1,37,9887,3.742
+CAG,2025,Competition,1,29,9887,2.933
+CAG,2025,"Customers, Retail and Distribution Channels",1,13,9887,1.315
+CAG,2025,Consumer Preferences and Health Trends,1,13,9887,1.315
+CAG,2025,Reputation and Brand,1,19,9887,1.922
+CAG,2025,Regulation and Legal,1,45,9887,4.551
+CAG,2025,Tax,1,2,9887,0.202
+CAG,2025,Cybersecurity and Data Privacy,1,33,9887,3.338
+CAG,2025,AI and Technological Change,1,13,9887,1.315
+CAG,2025,Intellectual Property,1,15,9887,1.517
+CAG,2025,Geopolitics,1,9,9887,0.91
+CAG,2025,Trade,1,12,9887,1.214
+CAG,2025,Climate and Environment,1,21,9887,2.124
+CAG,2025,Operations and Supply Chain,1,53,9887,5.361
+CAG,2025,"Product Safety, Quality and Liability",1,17,9887,1.719
+CAG,2025,Agricultural and Biological Hazards,1,6,9887,0.607
+CAG,2025,Financial Resilience,1,46,9887,4.653
+CAG,2025,Strategic Transactions and Transformation,1,26,9887,2.63
+CAG,2025,Human Capital and Labor,1,19,9887,1.922
+CAG,2025,Pandemics and Public Health,1,3,9887,0.303
+CAG,2025,Governance and Shareholder Structure,1,1,9887,0.101
+CAG,2025,Human Rights and Social Issues,1,3,9887,0.303
+CPB,2021,Macroeconomic and Market Conditions,1,16,5858,2.731
+CPB,2021,Commodity and Input Prices,1,15,5858,2.561
+CPB,2021,Competition,1,17,5858,2.902
+CPB,2021,"Customers, Retail and Distribution Channels",1,14,5858,2.39
+CPB,2021,Consumer Preferences and Health Trends,1,11,5858,1.878
+CPB,2021,Reputation and Brand,1,11,5858,1.878
+CPB,2021,Regulation and Legal,1,27,5858,4.609
+CPB,2021,Tax,0,0,5858,0.0
+CPB,2021,Cybersecurity and Data Privacy,1,15,5858,2.561
+CPB,2021,AI and Technological Change,1,1,5858,0.171
+CPB,2021,Intellectual Property,1,7,5858,1.195
+CPB,2021,Geopolitics,1,1,5858,0.171
+CPB,2021,Trade,1,2,5858,0.341
+CPB,2021,Climate and Environment,1,12,5858,2.048
+CPB,2021,Operations and Supply Chain,1,30,5858,5.121
+CPB,2021,"Product Safety, Quality and Liability",1,8,5858,1.366
+CPB,2021,Agricultural and Biological Hazards,1,4,5858,0.683
+CPB,2021,Financial Resilience,1,19,5858,3.243
+CPB,2021,Strategic Transactions and Transformation,1,22,5858,3.756
+CPB,2021,Human Capital and Labor,1,22,5858,3.756
+CPB,2021,Pandemics and Public Health,1,22,5858,3.756
+CPB,2021,Governance and Shareholder Structure,1,4,5858,0.683
+CPB,2021,Human Rights and Social Issues,0,0,5858,0.0
+CPB,2022,Macroeconomic and Market Conditions,1,22,6268,3.51
+CPB,2022,Commodity and Input Prices,1,15,6268,2.393
+CPB,2022,Competition,1,17,6268,2.712
+CPB,2022,"Customers, Retail and Distribution Channels",1,14,6268,2.234
+CPB,2022,Consumer Preferences and Health Trends,1,14,6268,2.234
+CPB,2022,Reputation and Brand,1,12,6268,1.914
+CPB,2022,Regulation and Legal,1,30,6268,4.786
+CPB,2022,Tax,0,0,6268,0.0
+CPB,2022,Cybersecurity and Data Privacy,1,19,6268,3.031
+CPB,2022,AI and Technological Change,1,1,6268,0.16
+CPB,2022,Intellectual Property,1,7,6268,1.117
+CPB,2022,Geopolitics,1,10,6268,1.595
+CPB,2022,Trade,1,4,6268,0.638
+CPB,2022,Climate and Environment,1,14,6268,2.234
+CPB,2022,Operations and Supply Chain,1,34,6268,5.424
+CPB,2022,"Product Safety, Quality and Liability",1,8,6268,1.276
+CPB,2022,Agricultural and Biological Hazards,1,4,6268,0.638
+CPB,2022,Financial Resilience,1,17,6268,2.712
+CPB,2022,Strategic Transactions and Transformation,1,20,6268,3.191
+CPB,2022,Human Capital and Labor,1,22,6268,3.51
+CPB,2022,Pandemics and Public Health,1,19,6268,3.031
+CPB,2022,Governance and Shareholder Structure,1,4,6268,0.638
+CPB,2022,Human Rights and Social Issues,0,0,6268,0.0
+CPB,2023,Macroeconomic and Market Conditions,1,25,6809,3.672
+CPB,2023,Commodity and Input Prices,1,14,6809,2.056
+CPB,2023,Competition,1,18,6809,2.644
+CPB,2023,"Customers, Retail and Distribution Channels",1,11,6809,1.616
+CPB,2023,Consumer Preferences and Health Trends,1,10,6809,1.469
+CPB,2023,Reputation and Brand,1,13,6809,1.909
+CPB,2023,Regulation and Legal,1,33,6809,4.847
+CPB,2023,Tax,0,0,6809,0.0
+CPB,2023,Cybersecurity and Data Privacy,1,23,6809,3.378
+CPB,2023,AI and Technological Change,1,2,6809,0.294
+CPB,2023,Intellectual Property,1,7,6809,1.028
+CPB,2023,Geopolitics,1,10,6809,1.469
+CPB,2023,Trade,1,4,6809,0.587
+CPB,2023,Climate and Environment,1,16,6809,2.35
+CPB,2023,Operations and Supply Chain,1,26,6809,3.818
+CPB,2023,"Product Safety, Quality and Liability",1,9,6809,1.322
+CPB,2023,Agricultural and Biological Hazards,1,7,6809,1.028
+CPB,2023,Financial Resilience,1,20,6809,2.937
+CPB,2023,Strategic Transactions and Transformation,1,38,6809,5.581
+CPB,2023,Human Capital and Labor,1,18,6809,2.644
+CPB,2023,Pandemics and Public Health,1,4,6809,0.587
+CPB,2023,Governance and Shareholder Structure,0,0,6809,0.0
+CPB,2023,Human Rights and Social Issues,0,0,6809,0.0
+CPB,2024,Macroeconomic and Market Conditions,1,27,7111,3.797
+CPB,2024,Commodity and Input Prices,1,14,7111,1.969
+CPB,2024,Competition,1,22,7111,3.094
+CPB,2024,"Customers, Retail and Distribution Channels",1,13,7111,1.828
+CPB,2024,Consumer Preferences and Health Trends,1,11,7111,1.547
+CPB,2024,Reputation and Brand,1,13,7111,1.828
+CPB,2024,Regulation and Legal,1,33,7111,4.641
+CPB,2024,Tax,1,1,7111,0.141
+CPB,2024,Cybersecurity and Data Privacy,1,24,7111,3.375
+CPB,2024,AI and Technological Change,1,5,7111,0.703
+CPB,2024,Intellectual Property,1,8,7111,1.125
+CPB,2024,Geopolitics,1,9,7111,1.266
+CPB,2024,Trade,1,6,7111,0.844
+CPB,2024,Climate and Environment,1,17,7111,2.391
+CPB,2024,Operations and Supply Chain,1,29,7111,4.078
+CPB,2024,"Product Safety, Quality and Liability",1,9,7111,1.266
+CPB,2024,Agricultural and Biological Hazards,1,7,7111,0.984
+CPB,2024,Financial Resilience,1,30,7111,4.219
+CPB,2024,Strategic Transactions and Transformation,1,25,7111,3.516
+CPB,2024,Human Capital and Labor,1,18,7111,2.531
+CPB,2024,Pandemics and Public Health,1,4,7111,0.563
+CPB,2024,Governance and Shareholder Structure,1,2,7111,0.281
+CPB,2024,Human Rights and Social Issues,0,0,7111,0.0
+CPB,2025,Macroeconomic and Market Conditions,1,27,7246,3.726
+CPB,2025,Commodity and Input Prices,1,15,7246,2.07
+CPB,2025,Competition,1,22,7246,3.036
+CPB,2025,"Customers, Retail and Distribution Channels",1,13,7246,1.794
+CPB,2025,Consumer Preferences and Health Trends,1,13,7246,1.794
+CPB,2025,Reputation and Brand,1,13,7246,1.794
+CPB,2025,Regulation and Legal,1,36,7246,4.968
+CPB,2025,Tax,0,0,7246,0.0
+CPB,2025,Cybersecurity and Data Privacy,1,24,7246,3.312
+CPB,2025,AI and Technological Change,1,5,7246,0.69
+CPB,2025,Intellectual Property,1,8,7246,1.104
+CPB,2025,Geopolitics,1,9,7246,1.242
+CPB,2025,Trade,1,20,7246,2.76
+CPB,2025,Climate and Environment,1,16,7246,2.208
+CPB,2025,Operations and Supply Chain,1,29,7246,4.002
+CPB,2025,"Product Safety, Quality and Liability",1,8,7246,1.104
+CPB,2025,Agricultural and Biological Hazards,1,7,7246,0.966
+CPB,2025,Financial Resilience,1,29,7246,4.002
+CPB,2025,Strategic Transactions and Transformation,1,17,7246,2.346
+CPB,2025,Human Capital and Labor,1,16,7246,2.208
+CPB,2025,Pandemics and Public Health,1,4,7246,0.552
+CPB,2025,Governance and Shareholder Structure,0,0,7246,0.0
+CPB,2025,Human Rights and Social Issues,0,0,7246,0.0
+GIS,2021,Macroeconomic and Market Conditions,1,24,4879,4.919
+GIS,2021,Commodity and Input Prices,1,10,4879,2.05
+GIS,2021,Competition,1,21,4879,4.304
+GIS,2021,"Customers, Retail and Distribution Channels",1,12,4879,2.46
+GIS,2021,Consumer Preferences and Health Trends,1,11,4879,2.255
+GIS,2021,Reputation and Brand,1,10,4879,2.05
+GIS,2021,Regulation and Legal,1,19,4879,3.894
+GIS,2021,Tax,0,0,4879,0.0
+GIS,2021,Cybersecurity and Data Privacy,1,8,4879,1.64
+GIS,2021,AI and Technological Change,1,1,4879,0.205
+GIS,2021,Intellectual Property,1,1,4879,0.205
+GIS,2021,Geopolitics,1,5,4879,1.025
+GIS,2021,Trade,1,5,4879,1.025
+GIS,2021,Climate and Environment,1,6,4879,1.23
+GIS,2021,Operations and Supply Chain,1,23,4879,4.714
+GIS,2021,"Product Safety, Quality and Liability",1,9,4879,1.845
+GIS,2021,Agricultural and Biological Hazards,1,2,4879,0.41
+GIS,2021,Financial Resilience,1,29,4879,5.944
+GIS,2021,Strategic Transactions and Transformation,1,8,4879,1.64
+GIS,2021,Human Capital and Labor,1,6,4879,1.23
+GIS,2021,Pandemics and Public Health,1,19,4879,3.894
+GIS,2021,Governance and Shareholder Structure,0,0,4879,0.0
+GIS,2021,Human Rights and Social Issues,0,0,4879,0.0
+GIS,2022,Macroeconomic and Market Conditions,1,24,5062,4.741
+GIS,2022,Commodity and Input Prices,1,11,5062,2.173
+GIS,2022,Competition,1,21,5062,4.149
+GIS,2022,"Customers, Retail and Distribution Channels",1,11,5062,2.173
+GIS,2022,Consumer Preferences and Health Trends,1,12,5062,2.371
+GIS,2022,Reputation and Brand,1,11,5062,2.173
+GIS,2022,Regulation and Legal,1,20,5062,3.951
+GIS,2022,Tax,0,0,5062,0.0
+GIS,2022,Cybersecurity and Data Privacy,1,8,5062,1.58
+GIS,2022,AI and Technological Change,1,1,5062,0.198
+GIS,2022,Intellectual Property,1,1,5062,0.198
+GIS,2022,Geopolitics,1,6,5062,1.185
+GIS,2022,Trade,1,5,5062,0.988
+GIS,2022,Climate and Environment,1,14,5062,2.766
+GIS,2022,Operations and Supply Chain,1,21,5062,4.149
+GIS,2022,"Product Safety, Quality and Liability",1,9,5062,1.778
+GIS,2022,Agricultural and Biological Hazards,1,3,5062,0.593
+GIS,2022,Financial Resilience,1,27,5062,5.334
+GIS,2022,Strategic Transactions and Transformation,1,8,5062,1.58
+GIS,2022,Human Capital and Labor,1,5,5062,0.988
+GIS,2022,Pandemics and Public Health,1,9,5062,1.778
+GIS,2022,Governance and Shareholder Structure,0,0,5062,0.0
+GIS,2022,Human Rights and Social Issues,0,0,5062,0.0
+GIS,2023,Macroeconomic and Market Conditions,1,16,4167,3.84
+GIS,2023,Commodity and Input Prices,1,10,4167,2.4
+GIS,2023,Competition,1,21,4167,5.04
+GIS,2023,"Customers, Retail and Distribution Channels",1,8,4167,1.92
+GIS,2023,Consumer Preferences and Health Trends,1,10,4167,2.4
+GIS,2023,Reputation and Brand,1,11,4167,2.64
+GIS,2023,Regulation and Legal,1,17,4167,4.08
+GIS,2023,Tax,0,0,4167,0.0
+GIS,2023,Cybersecurity and Data Privacy,1,8,4167,1.92
+GIS,2023,AI and Technological Change,1,1,4167,0.24
+GIS,2023,Intellectual Property,1,1,4167,0.24
+GIS,2023,Geopolitics,1,3,4167,0.72
+GIS,2023,Trade,1,3,4167,0.72
+GIS,2023,Climate and Environment,1,14,4167,3.36
+GIS,2023,Operations and Supply Chain,1,14,4167,3.36
+GIS,2023,"Product Safety, Quality and Liability",1,9,4167,2.16
+GIS,2023,Agricultural and Biological Hazards,1,3,4167,0.72
+GIS,2023,Financial Resilience,1,24,4167,5.76
+GIS,2023,Strategic Transactions and Transformation,1,8,4167,1.92
+GIS,2023,Human Capital and Labor,1,5,4167,1.2
+GIS,2023,Pandemics and Public Health,1,2,4167,0.48
+GIS,2023,Governance and Shareholder Structure,0,0,4167,0.0
+GIS,2023,Human Rights and Social Issues,0,0,4167,0.0
+GIS,2024,Macroeconomic and Market Conditions,1,16,4169,3.838
+GIS,2024,Commodity and Input Prices,1,10,4169,2.399
+GIS,2024,Competition,1,21,4169,5.037
+GIS,2024,"Customers, Retail and Distribution Channels",1,8,4169,1.919
+GIS,2024,Consumer Preferences and Health Trends,1,10,4169,2.399
+GIS,2024,Reputation and Brand,1,11,4169,2.639
+GIS,2024,Regulation and Legal,1,17,4169,4.078
+GIS,2024,Tax,0,0,4169,0.0
+GIS,2024,Cybersecurity and Data Privacy,1,8,4169,1.919
+GIS,2024,AI and Technological Change,1,1,4169,0.24
+GIS,2024,Intellectual Property,1,1,4169,0.24
+GIS,2024,Geopolitics,1,3,4169,0.72
+GIS,2024,Trade,1,3,4169,0.72
+GIS,2024,Climate and Environment,1,14,4169,3.358
+GIS,2024,Operations and Supply Chain,1,14,4169,3.358
+GIS,2024,"Product Safety, Quality and Liability",1,9,4169,2.159
+GIS,2024,Agricultural and Biological Hazards,1,3,4169,0.72
+GIS,2024,Financial Resilience,1,24,4169,5.757
+GIS,2024,Strategic Transactions and Transformation,1,8,4169,1.919
+GIS,2024,Human Capital and Labor,1,5,4169,1.199
+GIS,2024,Pandemics and Public Health,1,2,4169,0.48
+GIS,2024,Governance and Shareholder Structure,0,0,4169,0.0
+GIS,2024,Human Rights and Social Issues,0,0,4169,0.0
+GIS,2025,Macroeconomic and Market Conditions,1,16,4363,3.667
+GIS,2025,Commodity and Input Prices,1,10,4363,2.292
+GIS,2025,Competition,1,21,4363,4.813
+GIS,2025,"Customers, Retail and Distribution Channels",1,8,4363,1.834
+GIS,2025,Consumer Preferences and Health Trends,1,11,4363,2.521
+GIS,2025,Reputation and Brand,1,11,4363,2.521
+GIS,2025,Regulation and Legal,1,18,4363,4.126
+GIS,2025,Tax,0,0,4363,0.0
+GIS,2025,Cybersecurity and Data Privacy,1,8,4363,1.834
+GIS,2025,AI and Technological Change,1,1,4363,0.229
+GIS,2025,Intellectual Property,1,1,4363,0.229
+GIS,2025,Geopolitics,1,3,4363,0.688
+GIS,2025,Trade,1,3,4363,0.688
+GIS,2025,Climate and Environment,1,14,4363,3.209
+GIS,2025,Operations and Supply Chain,1,14,4363,3.209
+GIS,2025,"Product Safety, Quality and Liability",1,9,4363,2.063
+GIS,2025,Agricultural and Biological Hazards,1,3,4363,0.688
+GIS,2025,Financial Resilience,1,24,4363,5.501
+GIS,2025,Strategic Transactions and Transformation,1,8,4363,1.834
+GIS,2025,Human Capital and Labor,1,5,4363,1.146
+GIS,2025,Pandemics and Public Health,1,2,4363,0.458
+GIS,2025,Governance and Shareholder Structure,0,0,4363,0.0
+GIS,2025,Human Rights and Social Issues,0,0,4363,0.0
+HSY,2021,Macroeconomic and Market Conditions,1,9,4588,1.962
+HSY,2021,Commodity and Input Prices,1,15,4588,3.269
+HSY,2021,Competition,1,11,4588,2.398
+HSY,2021,"Customers, Retail and Distribution Channels",1,5,4588,1.09
+HSY,2021,Consumer Preferences and Health Trends,1,3,4588,0.654
+HSY,2021,Reputation and Brand,1,13,4588,2.833
+HSY,2021,Regulation and Legal,1,15,4588,3.269
+HSY,2021,Tax,1,2,4588,0.436
+HSY,2021,Cybersecurity and Data Privacy,1,12,4588,2.616
+HSY,2021,AI and Technological Change,1,11,4588,2.398
+HSY,2021,Intellectual Property,0,0,4588,0.0
+HSY,2021,Geopolitics,1,6,4588,1.308
+HSY,2021,Trade,1,4,4588,0.872
+HSY,2021,Climate and Environment,1,15,4588,3.269
+HSY,2021,Operations and Supply Chain,1,28,4588,6.103
+HSY,2021,"Product Safety, Quality and Liability",1,2,4588,0.436
+HSY,2021,Agricultural and Biological Hazards,1,3,4588,0.654
+HSY,2021,Financial Resilience,1,9,4588,1.962
+HSY,2021,Strategic Transactions and Transformation,1,15,4588,3.269
+HSY,2021,Human Capital and Labor,1,10,4588,2.18
+HSY,2021,Pandemics and Public Health,1,10,4588,2.18
+HSY,2021,Governance and Shareholder Structure,1,1,4588,0.218
+HSY,2021,Human Rights and Social Issues,1,1,4588,0.218
+HSY,2022,Macroeconomic and Market Conditions,1,8,4160,1.923
+HSY,2022,Commodity and Input Prices,1,14,4160,3.365
+HSY,2022,Competition,1,11,4160,2.644
+HSY,2022,"Customers, Retail and Distribution Channels",1,4,4160,0.962
+HSY,2022,Consumer Preferences and Health Trends,1,2,4160,0.481
+HSY,2022,Reputation and Brand,1,13,4160,3.125
+HSY,2022,Regulation and Legal,1,14,4160,3.365
+HSY,2022,Tax,1,2,4160,0.481
+HSY,2022,Cybersecurity and Data Privacy,1,12,4160,2.885
+HSY,2022,AI and Technological Change,1,11,4160,2.644
+HSY,2022,Intellectual Property,0,0,4160,0.0
+HSY,2022,Geopolitics,1,11,4160,2.644
+HSY,2022,Trade,1,4,4160,0.962
+HSY,2022,Climate and Environment,1,15,4160,3.606
+HSY,2022,Operations and Supply Chain,1,25,4160,6.01
+HSY,2022,"Product Safety, Quality and Liability",1,2,4160,0.481
+HSY,2022,Agricultural and Biological Hazards,1,3,4160,0.721
+HSY,2022,Financial Resilience,1,9,4160,2.163
+HSY,2022,Strategic Transactions and Transformation,1,15,4160,3.606
+HSY,2022,Human Capital and Labor,1,10,4160,2.404
+HSY,2022,Pandemics and Public Health,1,2,4160,0.481
+HSY,2022,Governance and Shareholder Structure,1,1,4160,0.24
+HSY,2022,Human Rights and Social Issues,1,1,4160,0.24
+HSY,2023,Macroeconomic and Market Conditions,1,9,4629,1.944
+HSY,2023,Commodity and Input Prices,1,15,4629,3.24
+HSY,2023,Competition,1,11,4629,2.376
+HSY,2023,"Customers, Retail and Distribution Channels",1,4,4629,0.864
+HSY,2023,Consumer Preferences and Health Trends,1,2,4629,0.432
+HSY,2023,Reputation and Brand,1,15,4629,3.24
+HSY,2023,Regulation and Legal,1,17,4629,3.672
+HSY,2023,Tax,1,2,4629,0.432
+HSY,2023,Cybersecurity and Data Privacy,1,16,4629,3.456
+HSY,2023,AI and Technological Change,1,12,4629,2.592
+HSY,2023,Intellectual Property,0,0,4629,0.0
+HSY,2023,Geopolitics,1,11,4629,2.376
+HSY,2023,Trade,1,5,4629,1.08
+HSY,2023,Climate and Environment,1,19,4629,4.105
+HSY,2023,Operations and Supply Chain,1,27,4629,5.833
+HSY,2023,"Product Safety, Quality and Liability",1,2,4629,0.432
+HSY,2023,Agricultural and Biological Hazards,1,3,4629,0.648
+HSY,2023,Financial Resilience,1,9,4629,1.944
+HSY,2023,Strategic Transactions and Transformation,1,17,4629,3.672
+HSY,2023,Human Capital and Labor,1,10,4629,2.16
+HSY,2023,Pandemics and Public Health,1,2,4629,0.432
+HSY,2023,Governance and Shareholder Structure,1,1,4629,0.216
+HSY,2023,Human Rights and Social Issues,1,1,4629,0.216
+HSY,2024,Macroeconomic and Market Conditions,1,9,4707,1.912
+HSY,2024,Commodity and Input Prices,1,16,4707,3.399
+HSY,2024,Competition,1,11,4707,2.337
+HSY,2024,"Customers, Retail and Distribution Channels",1,4,4707,0.85
+HSY,2024,Consumer Preferences and Health Trends,1,3,4707,0.637
+HSY,2024,Reputation and Brand,1,14,4707,2.974
+HSY,2024,Regulation and Legal,1,17,4707,3.612
+HSY,2024,Tax,1,2,4707,0.425
+HSY,2024,Cybersecurity and Data Privacy,1,15,4707,3.187
+HSY,2024,AI and Technological Change,1,12,4707,2.549
+HSY,2024,Intellectual Property,0,0,4707,0.0
+HSY,2024,Geopolitics,1,11,4707,2.337
+HSY,2024,Trade,1,6,4707,1.275
+HSY,2024,Climate and Environment,1,19,4707,4.037
+HSY,2024,Operations and Supply Chain,1,27,4707,5.736
+HSY,2024,"Product Safety, Quality and Liability",1,2,4707,0.425
+HSY,2024,Agricultural and Biological Hazards,1,3,4707,0.637
+HSY,2024,Financial Resilience,1,8,4707,1.7
+HSY,2024,Strategic Transactions and Transformation,1,16,4707,3.399
+HSY,2024,Human Capital and Labor,1,10,4707,2.124
+HSY,2024,Pandemics and Public Health,1,2,4707,0.425
+HSY,2024,Governance and Shareholder Structure,1,1,4707,0.212
+HSY,2024,Human Rights and Social Issues,1,1,4707,0.212
+HSY,2025,Macroeconomic and Market Conditions,1,9,4745,1.897
+HSY,2025,Commodity and Input Prices,1,16,4745,3.372
+HSY,2025,Competition,1,12,4745,2.529
+HSY,2025,"Customers, Retail and Distribution Channels",1,5,4745,1.054
+HSY,2025,Consumer Preferences and Health Trends,1,3,4745,0.632
+HSY,2025,Reputation and Brand,1,17,4745,3.583
+HSY,2025,Regulation and Legal,1,18,4745,3.793
+HSY,2025,Tax,1,2,4745,0.421
+HSY,2025,Cybersecurity and Data Privacy,1,16,4745,3.372
+HSY,2025,AI and Technological Change,1,16,4745,3.372
+HSY,2025,Intellectual Property,1,1,4745,0.211
+HSY,2025,Geopolitics,1,6,4745,1.264
+HSY,2025,Trade,1,8,4745,1.686
+HSY,2025,Climate and Environment,1,17,4745,3.583
+HSY,2025,Operations and Supply Chain,1,27,4745,5.69
+HSY,2025,"Product Safety, Quality and Liability",1,2,4745,0.421
+HSY,2025,Agricultural and Biological Hazards,1,3,4745,0.632
+HSY,2025,Financial Resilience,1,8,4745,1.686
+HSY,2025,Strategic Transactions and Transformation,1,18,4745,3.793
+HSY,2025,Human Capital and Labor,1,10,4745,2.107
+HSY,2025,Pandemics and Public Health,1,2,4745,0.421
+HSY,2025,Governance and Shareholder Structure,1,1,4745,0.211
+HSY,2025,Human Rights and Social Issues,1,1,4745,0.211
+KHC,2021,Macroeconomic and Market Conditions,1,34,11726,2.9
+KHC,2021,Commodity and Input Prices,1,32,11726,2.729
+KHC,2021,Competition,1,37,11726,3.155
+KHC,2021,"Customers, Retail and Distribution Channels",1,22,11726,1.876
+KHC,2021,Consumer Preferences and Health Trends,1,19,11726,1.62
+KHC,2021,Reputation and Brand,1,22,11726,1.876
+KHC,2021,Regulation and Legal,1,51,11726,4.349
+KHC,2021,Tax,1,17,11726,1.45
+KHC,2021,Cybersecurity and Data Privacy,1,15,11726,1.279
+KHC,2021,AI and Technological Change,1,1,11726,0.085
+KHC,2021,Intellectual Property,1,16,11726,1.364
+KHC,2021,Geopolitics,1,6,11726,0.512
+KHC,2021,Trade,1,8,11726,0.682
+KHC,2021,Climate and Environment,1,14,11726,1.194
+KHC,2021,Operations and Supply Chain,1,35,11726,2.985
+KHC,2021,"Product Safety, Quality and Liability",1,10,11726,0.853
+KHC,2021,Agricultural and Biological Hazards,1,2,11726,0.171
+KHC,2021,Financial Resilience,1,71,11726,6.055
+KHC,2021,Strategic Transactions and Transformation,1,23,11726,1.961
+KHC,2021,Human Capital and Labor,1,14,11726,1.194
+KHC,2021,Pandemics and Public Health,1,16,11726,1.364
+KHC,2021,Governance and Shareholder Structure,1,11,11726,0.938
+KHC,2021,Human Rights and Social Issues,0,0,11726,0.0
+KHC,2022,Macroeconomic and Market Conditions,1,33,11498,2.87
+KHC,2022,Commodity and Input Prices,1,34,11498,2.957
+KHC,2022,Competition,1,36,11498,3.131
+KHC,2022,"Customers, Retail and Distribution Channels",1,19,11498,1.652
+KHC,2022,Consumer Preferences and Health Trends,1,18,11498,1.565
+KHC,2022,Reputation and Brand,1,22,11498,1.913
+KHC,2022,Regulation and Legal,1,55,11498,4.783
+KHC,2022,Tax,1,19,11498,1.652
+KHC,2022,Cybersecurity and Data Privacy,1,20,11498,1.739
+KHC,2022,AI and Technological Change,1,1,11498,0.087
+KHC,2022,Intellectual Property,1,16,11498,1.392
+KHC,2022,Geopolitics,1,16,11498,1.392
+KHC,2022,Trade,1,9,11498,0.783
+KHC,2022,Climate and Environment,1,17,11498,1.479
+KHC,2022,Operations and Supply Chain,1,39,11498,3.392
+KHC,2022,"Product Safety, Quality and Liability",1,10,11498,0.87
+KHC,2022,Agricultural and Biological Hazards,1,3,11498,0.261
+KHC,2022,Financial Resilience,1,64,11498,5.566
+KHC,2022,Strategic Transactions and Transformation,1,24,11498,2.087
+KHC,2022,Human Capital and Labor,1,16,11498,1.392
+KHC,2022,Pandemics and Public Health,1,7,11498,0.609
+KHC,2022,Governance and Shareholder Structure,1,7,11498,0.609
+KHC,2022,Human Rights and Social Issues,1,2,11498,0.174
+KHC,2023,Macroeconomic and Market Conditions,1,31,12415,2.497
+KHC,2023,Commodity and Input Prices,1,34,12415,2.739
+KHC,2023,Competition,1,39,12415,3.141
+KHC,2023,"Customers, Retail and Distribution Channels",1,22,12415,1.772
+KHC,2023,Consumer Preferences and Health Trends,1,20,12415,1.611
+KHC,2023,Reputation and Brand,1,25,12415,2.014
+KHC,2023,Regulation and Legal,1,57,12415,4.591
+KHC,2023,Tax,1,19,12415,1.53
+KHC,2023,Cybersecurity and Data Privacy,1,23,12415,1.853
+KHC,2023,AI and Technological Change,1,2,12415,0.161
+KHC,2023,Intellectual Property,1,17,12415,1.369
+KHC,2023,Geopolitics,1,20,12415,1.611
+KHC,2023,Trade,1,12,12415,0.967
+KHC,2023,Climate and Environment,1,17,12415,1.369
+KHC,2023,Operations and Supply Chain,1,40,12415,3.222
+KHC,2023,"Product Safety, Quality and Liability",1,10,12415,0.805
+KHC,2023,Agricultural and Biological Hazards,1,3,12415,0.242
+KHC,2023,Financial Resilience,1,67,12415,5.397
+KHC,2023,Strategic Transactions and Transformation,1,23,12415,1.853
+KHC,2023,Human Capital and Labor,1,16,12415,1.289
+KHC,2023,Pandemics and Public Health,1,6,12415,0.483
+KHC,2023,Governance and Shareholder Structure,1,8,12415,0.644
+KHC,2023,Human Rights and Social Issues,1,7,12415,0.564
+KHC,2024,Macroeconomic and Market Conditions,1,31,12668,2.447
+KHC,2024,Commodity and Input Prices,1,33,12668,2.605
+KHC,2024,Competition,1,41,12668,3.237
+KHC,2024,"Customers, Retail and Distribution Channels",1,22,12668,1.737
+KHC,2024,Consumer Preferences and Health Trends,1,23,12668,1.816
+KHC,2024,Reputation and Brand,1,27,12668,2.131
+KHC,2024,Regulation and Legal,1,60,12668,4.736
+KHC,2024,Tax,1,19,12668,1.5
+KHC,2024,Cybersecurity and Data Privacy,1,24,12668,1.895
+KHC,2024,AI and Technological Change,1,2,12668,0.158
+KHC,2024,Intellectual Property,1,15,12668,1.184
+KHC,2024,Geopolitics,1,19,12668,1.5
+KHC,2024,Trade,1,12,12668,0.947
+KHC,2024,Climate and Environment,1,18,12668,1.421
+KHC,2024,Operations and Supply Chain,1,41,12668,3.237
+KHC,2024,"Product Safety, Quality and Liability",1,10,12668,0.789
+KHC,2024,Agricultural and Biological Hazards,1,3,12668,0.237
+KHC,2024,Financial Resilience,1,66,12668,5.21
+KHC,2024,Strategic Transactions and Transformation,1,23,12668,1.816
+KHC,2024,Human Capital and Labor,1,15,12668,1.184
+KHC,2024,Pandemics and Public Health,1,5,12668,0.395
+KHC,2024,Governance and Shareholder Structure,1,8,12668,0.632
+KHC,2024,Human Rights and Social Issues,1,8,12668,0.632
+KHC,2025,Macroeconomic and Market Conditions,1,38,13269,2.864
+KHC,2025,Commodity and Input Prices,1,32,13269,2.412
+KHC,2025,Competition,1,41,13269,3.09
+KHC,2025,"Customers, Retail and Distribution Channels",1,20,13269,1.507
+KHC,2025,Consumer Preferences and Health Trends,1,24,13269,1.809
+KHC,2025,Reputation and Brand,1,26,13269,1.959
+KHC,2025,Regulation and Legal,1,57,13269,4.296
+KHC,2025,Tax,1,19,13269,1.432
+KHC,2025,Cybersecurity and Data Privacy,1,24,13269,1.809
+KHC,2025,AI and Technological Change,1,2,13269,0.151
+KHC,2025,Intellectual Property,1,15,13269,1.13
+KHC,2025,Geopolitics,1,20,13269,1.507
+KHC,2025,Trade,1,10,13269,0.754
+KHC,2025,Climate and Environment,1,13,13269,0.98
+KHC,2025,Operations and Supply Chain,1,39,13269,2.939
+KHC,2025,"Product Safety, Quality and Liability",1,10,13269,0.754
+KHC,2025,Agricultural and Biological Hazards,1,3,13269,0.226
+KHC,2025,Financial Resilience,1,69,13269,5.2
+KHC,2025,Strategic Transactions and Transformation,1,53,13269,3.994
+KHC,2025,Human Capital and Labor,1,16,13269,1.206
+KHC,2025,Pandemics and Public Health,1,5,13269,0.377
+KHC,2025,Governance and Shareholder Structure,1,10,13269,0.754
+KHC,2025,Human Rights and Social Issues,1,5,13269,0.377
+KO,2021,Macroeconomic and Market Conditions,1,28,12765,2.193
+KO,2021,Commodity and Input Prices,1,44,12765,3.447
+KO,2021,Competition,1,20,12765,1.567
+KO,2021,"Customers, Retail and Distribution Channels",1,70,12765,5.484
+KO,2021,Consumer Preferences and Health Trends,1,20,12765,1.567
+KO,2021,Reputation and Brand,1,42,12765,3.29
+KO,2021,Regulation and Legal,1,61,12765,4.779
+KO,2021,Tax,1,14,12765,1.097
+KO,2021,Cybersecurity and Data Privacy,1,38,12765,2.977
+KO,2021,AI and Technological Change,1,4,12765,0.313
+KO,2021,Intellectual Property,1,11,12765,0.862
+KO,2021,Geopolitics,1,8,12765,0.627
+KO,2021,Trade,1,6,12765,0.47
+KO,2021,Climate and Environment,1,35,12765,2.742
+KO,2021,Operations and Supply Chain,1,32,12765,2.507
+KO,2021,"Product Safety, Quality and Liability",1,11,12765,0.862
+KO,2021,Agricultural and Biological Hazards,1,8,12765,0.627
+KO,2021,Financial Resilience,1,22,12765,1.723
+KO,2021,Strategic Transactions and Transformation,1,20,12765,1.567
+KO,2021,Human Capital and Labor,1,20,12765,1.567
+KO,2021,Pandemics and Public Health,1,11,12765,0.862
+KO,2021,Governance and Shareholder Structure,1,2,12765,0.157
+KO,2021,Human Rights and Social Issues,1,9,12765,0.705
+KO,2022,Macroeconomic and Market Conditions,1,29,12796,2.266
+KO,2022,Commodity and Input Prices,1,38,12796,2.97
+KO,2022,Competition,1,21,12796,1.641
+KO,2022,"Customers, Retail and Distribution Channels",1,69,12796,5.392
+KO,2022,Consumer Preferences and Health Trends,1,20,12796,1.563
+KO,2022,Reputation and Brand,1,36,12796,2.813
+KO,2022,Regulation and Legal,1,60,12796,4.689
+KO,2022,Tax,1,14,12796,1.094
+KO,2022,Cybersecurity and Data Privacy,1,42,12796,3.282
+KO,2022,AI and Technological Change,1,4,12796,0.313
+KO,2022,Intellectual Property,1,13,12796,1.016
+KO,2022,Geopolitics,1,13,12796,1.016
+KO,2022,Trade,1,9,12796,0.703
+KO,2022,Climate and Environment,1,32,12796,2.501
+KO,2022,Operations and Supply Chain,1,35,12796,2.735
+KO,2022,"Product Safety, Quality and Liability",1,13,12796,1.016
+KO,2022,Agricultural and Biological Hazards,1,11,12796,0.86
+KO,2022,Financial Resilience,1,24,12796,1.876
+KO,2022,Strategic Transactions and Transformation,1,20,12796,1.563
+KO,2022,Human Capital and Labor,1,20,12796,1.563
+KO,2022,Pandemics and Public Health,1,10,12796,0.781
+KO,2022,Governance and Shareholder Structure,1,2,12796,0.156
+KO,2022,Human Rights and Social Issues,1,9,12796,0.703
+KO,2023,Macroeconomic and Market Conditions,1,29,13090,2.215
+KO,2023,Commodity and Input Prices,1,36,13090,2.75
+KO,2023,Competition,1,21,13090,1.604
+KO,2023,"Customers, Retail and Distribution Channels",1,67,13090,5.118
+KO,2023,Consumer Preferences and Health Trends,1,18,13090,1.375
+KO,2023,Reputation and Brand,1,39,13090,2.979
+KO,2023,Regulation and Legal,1,71,13090,5.424
+KO,2023,Tax,1,19,13090,1.451
+KO,2023,Cybersecurity and Data Privacy,1,47,13090,3.591
+KO,2023,AI and Technological Change,1,7,13090,0.535
+KO,2023,Intellectual Property,1,13,13090,0.993
+KO,2023,Geopolitics,1,13,13090,0.993
+KO,2023,Trade,1,9,13090,0.688
+KO,2023,Climate and Environment,1,31,13090,2.368
+KO,2023,Operations and Supply Chain,1,32,13090,2.445
+KO,2023,"Product Safety, Quality and Liability",1,14,13090,1.07
+KO,2023,Agricultural and Biological Hazards,1,11,13090,0.84
+KO,2023,Financial Resilience,1,23,13090,1.757
+KO,2023,Strategic Transactions and Transformation,1,19,13090,1.451
+KO,2023,Human Capital and Labor,1,23,13090,1.757
+KO,2023,Pandemics and Public Health,1,4,13090,0.306
+KO,2023,Governance and Shareholder Structure,1,2,13090,0.153
+KO,2023,Human Rights and Social Issues,1,8,13090,0.611
+KO,2024,Macroeconomic and Market Conditions,1,29,13305,2.18
+KO,2024,Commodity and Input Prices,1,38,13305,2.856
+KO,2024,Competition,1,21,13305,1.578
+KO,2024,"Customers, Retail and Distribution Channels",1,70,13305,5.261
+KO,2024,Consumer Preferences and Health Trends,1,17,13305,1.278
+KO,2024,Reputation and Brand,1,37,13305,2.781
+KO,2024,Regulation and Legal,1,73,13305,5.487
+KO,2024,Tax,1,19,13305,1.428
+KO,2024,Cybersecurity and Data Privacy,1,47,13305,3.533
+KO,2024,AI and Technological Change,1,10,13305,0.752
+KO,2024,Intellectual Property,1,12,13305,0.902
+KO,2024,Geopolitics,1,13,13305,0.977
+KO,2024,Trade,1,9,13305,0.676
+KO,2024,Climate and Environment,1,31,13305,2.33
+KO,2024,Operations and Supply Chain,1,34,13305,2.555
+KO,2024,"Product Safety, Quality and Liability",1,15,13305,1.127
+KO,2024,Agricultural and Biological Hazards,1,11,13305,0.827
+KO,2024,Financial Resilience,1,23,13305,1.729
+KO,2024,Strategic Transactions and Transformation,1,19,13305,1.428
+KO,2024,Human Capital and Labor,1,23,13305,1.729
+KO,2024,Pandemics and Public Health,1,3,13305,0.225
+KO,2024,Governance and Shareholder Structure,1,2,13305,0.15
+KO,2024,Human Rights and Social Issues,1,8,13305,0.601
+KO,2025,Macroeconomic and Market Conditions,1,29,13516,2.146
+KO,2025,Commodity and Input Prices,1,37,13516,2.737
+KO,2025,Competition,1,21,13516,1.554
+KO,2025,"Customers, Retail and Distribution Channels",1,71,13516,5.253
+KO,2025,Consumer Preferences and Health Trends,1,17,13516,1.258
+KO,2025,Reputation and Brand,1,38,13516,2.811
+KO,2025,Regulation and Legal,1,75,13516,5.549
+KO,2025,Tax,1,21,13516,1.554
+KO,2025,Cybersecurity and Data Privacy,1,47,13516,3.477
+KO,2025,AI and Technological Change,1,11,13516,0.814
+KO,2025,Intellectual Property,1,12,13516,0.888
+KO,2025,Geopolitics,1,13,13516,0.962
+KO,2025,Trade,1,9,13516,0.666
+KO,2025,Climate and Environment,1,31,13516,2.294
+KO,2025,Operations and Supply Chain,1,38,13516,2.811
+KO,2025,"Product Safety, Quality and Liability",1,17,13516,1.258
+KO,2025,Agricultural and Biological Hazards,1,12,13516,0.888
+KO,2025,Financial Resilience,1,23,13516,1.702
+KO,2025,Strategic Transactions and Transformation,1,19,13516,1.406
+KO,2025,Human Capital and Labor,1,24,13516,1.776
+KO,2025,Pandemics and Public Health,1,3,13516,0.222
+KO,2025,Governance and Shareholder Structure,1,2,13516,0.148
+KO,2025,Human Rights and Social Issues,1,8,13516,0.592
+MDLZ,2021,Macroeconomic and Market Conditions,1,43,10980,3.916
+MDLZ,2021,Commodity and Input Prices,1,30,10980,2.732
+MDLZ,2021,Competition,1,25,10980,2.277
+MDLZ,2021,"Customers, Retail and Distribution Channels",1,24,10980,2.186
+MDLZ,2021,Consumer Preferences and Health Trends,1,21,10980,1.913
+MDLZ,2021,Reputation and Brand,1,36,10980,3.279
+MDLZ,2021,Regulation and Legal,1,56,10980,5.1
+MDLZ,2021,Tax,1,11,10980,1.002
+MDLZ,2021,Cybersecurity and Data Privacy,1,25,10980,2.277
+MDLZ,2021,AI and Technological Change,1,5,10980,0.455
+MDLZ,2021,Intellectual Property,1,14,10980,1.275
+MDLZ,2021,Geopolitics,1,8,10980,0.729
+MDLZ,2021,Trade,1,6,10980,0.546
+MDLZ,2021,Climate and Environment,1,21,10980,1.913
+MDLZ,2021,Operations and Supply Chain,1,49,10980,4.463
+MDLZ,2021,"Product Safety, Quality and Liability",1,8,10980,0.729
+MDLZ,2021,Agricultural and Biological Hazards,1,3,10980,0.273
+MDLZ,2021,Financial Resilience,1,32,10980,2.914
+MDLZ,2021,Strategic Transactions and Transformation,1,13,10980,1.184
+MDLZ,2021,Human Capital and Labor,1,19,10980,1.73
+MDLZ,2021,Pandemics and Public Health,1,38,10980,3.461
+MDLZ,2021,Governance and Shareholder Structure,1,5,10980,0.455
+MDLZ,2021,Human Rights and Social Issues,1,5,10980,0.455
+MDLZ,2022,Macroeconomic and Market Conditions,1,42,11891,3.532
+MDLZ,2022,Commodity and Input Prices,1,34,11891,2.859
+MDLZ,2022,Competition,1,25,11891,2.102
+MDLZ,2022,"Customers, Retail and Distribution Channels",1,23,11891,1.934
+MDLZ,2022,Consumer Preferences and Health Trends,1,21,11891,1.766
+MDLZ,2022,Reputation and Brand,1,42,11891,3.532
+MDLZ,2022,Regulation and Legal,1,65,11891,5.466
+MDLZ,2022,Tax,1,11,11891,0.925
+MDLZ,2022,Cybersecurity and Data Privacy,1,27,11891,2.271
+MDLZ,2022,AI and Technological Change,1,5,11891,0.42
+MDLZ,2022,Intellectual Property,1,14,11891,1.177
+MDLZ,2022,Geopolitics,1,22,11891,1.85
+MDLZ,2022,Trade,1,11,11891,0.925
+MDLZ,2022,Climate and Environment,1,24,11891,2.018
+MDLZ,2022,Operations and Supply Chain,1,49,11891,4.121
+MDLZ,2022,"Product Safety, Quality and Liability",1,8,11891,0.673
+MDLZ,2022,Agricultural and Biological Hazards,1,3,11891,0.252
+MDLZ,2022,Financial Resilience,1,31,11891,2.607
+MDLZ,2022,Strategic Transactions and Transformation,1,12,11891,1.009
+MDLZ,2022,Human Capital and Labor,1,19,11891,1.598
+MDLZ,2022,Pandemics and Public Health,1,25,11891,2.102
+MDLZ,2022,Governance and Shareholder Structure,1,7,11891,0.589
+MDLZ,2022,Human Rights and Social Issues,1,5,11891,0.42
+MDLZ,2023,Macroeconomic and Market Conditions,1,42,12085,3.475
+MDLZ,2023,Commodity and Input Prices,1,33,12085,2.731
+MDLZ,2023,Competition,1,29,12085,2.4
+MDLZ,2023,"Customers, Retail and Distribution Channels",1,24,12085,1.986
+MDLZ,2023,Consumer Preferences and Health Trends,1,21,12085,1.738
+MDLZ,2023,Reputation and Brand,1,43,12085,3.558
+MDLZ,2023,Regulation and Legal,1,67,12085,5.544
+MDLZ,2023,Tax,1,10,12085,0.827
+MDLZ,2023,Cybersecurity and Data Privacy,1,31,12085,2.565
+MDLZ,2023,AI and Technological Change,1,7,12085,0.579
+MDLZ,2023,Intellectual Property,1,14,12085,1.158
+MDLZ,2023,Geopolitics,1,23,12085,1.903
+MDLZ,2023,Trade,1,12,12085,0.993
+MDLZ,2023,Climate and Environment,1,25,12085,2.069
+MDLZ,2023,Operations and Supply Chain,1,45,12085,3.724
+MDLZ,2023,"Product Safety, Quality and Liability",1,9,12085,0.745
+MDLZ,2023,Agricultural and Biological Hazards,1,4,12085,0.331
+MDLZ,2023,Financial Resilience,1,30,12085,2.482
+MDLZ,2023,Strategic Transactions and Transformation,1,12,12085,0.993
+MDLZ,2023,Human Capital and Labor,1,18,12085,1.489
+MDLZ,2023,Pandemics and Public Health,1,9,12085,0.745
+MDLZ,2023,Governance and Shareholder Structure,1,7,12085,0.579
+MDLZ,2023,Human Rights and Social Issues,1,6,12085,0.496
+MDLZ,2024,Macroeconomic and Market Conditions,1,38,12286,3.093
+MDLZ,2024,Commodity and Input Prices,1,35,12286,2.849
+MDLZ,2024,Competition,1,29,12286,2.36
+MDLZ,2024,"Customers, Retail and Distribution Channels",1,24,12286,1.953
+MDLZ,2024,Consumer Preferences and Health Trends,1,20,12286,1.628
+MDLZ,2024,Reputation and Brand,1,45,12286,3.663
+MDLZ,2024,Regulation and Legal,1,74,12286,6.023
+MDLZ,2024,Tax,1,11,12286,0.895
+MDLZ,2024,Cybersecurity and Data Privacy,1,29,12286,2.36
+MDLZ,2024,AI and Technological Change,1,8,12286,0.651
+MDLZ,2024,Intellectual Property,1,13,12286,1.058
+MDLZ,2024,Geopolitics,1,24,12286,1.953
+MDLZ,2024,Trade,1,28,12286,2.279
+MDLZ,2024,Climate and Environment,1,23,12286,1.872
+MDLZ,2024,Operations and Supply Chain,1,46,12286,3.744
+MDLZ,2024,"Product Safety, Quality and Liability",1,11,12286,0.895
+MDLZ,2024,Agricultural and Biological Hazards,1,4,12286,0.326
+MDLZ,2024,Financial Resilience,1,30,12286,2.442
+MDLZ,2024,Strategic Transactions and Transformation,1,12,12286,0.977
+MDLZ,2024,Human Capital and Labor,1,18,12286,1.465
+MDLZ,2024,Pandemics and Public Health,1,4,12286,0.326
+MDLZ,2024,Governance and Shareholder Structure,1,3,12286,0.244
+MDLZ,2024,Human Rights and Social Issues,1,6,12286,0.488
+MDLZ,2025,Macroeconomic and Market Conditions,1,37,11816,3.131
+MDLZ,2025,Commodity and Input Prices,1,33,11816,2.793
+MDLZ,2025,Competition,1,28,11816,2.37
+MDLZ,2025,"Customers, Retail and Distribution Channels",1,22,11816,1.862
+MDLZ,2025,Consumer Preferences and Health Trends,1,22,11816,1.862
+MDLZ,2025,Reputation and Brand,1,33,11816,2.793
+MDLZ,2025,Regulation and Legal,1,77,11816,6.517
+MDLZ,2025,Tax,1,12,11816,1.016
+MDLZ,2025,Cybersecurity and Data Privacy,1,28,11816,2.37
+MDLZ,2025,AI and Technological Change,1,12,11816,1.016
+MDLZ,2025,Intellectual Property,1,15,11816,1.269
+MDLZ,2025,Geopolitics,1,22,11816,1.862
+MDLZ,2025,Trade,1,28,11816,2.37
+MDLZ,2025,Climate and Environment,1,22,11816,1.862
+MDLZ,2025,Operations and Supply Chain,1,40,11816,3.385
+MDLZ,2025,"Product Safety, Quality and Liability",1,13,11816,1.1
+MDLZ,2025,Agricultural and Biological Hazards,1,5,11816,0.423
+MDLZ,2025,Financial Resilience,1,28,11816,2.37
+MDLZ,2025,Strategic Transactions and Transformation,1,10,11816,0.846
+MDLZ,2025,Human Capital and Labor,1,17,11816,1.439
+MDLZ,2025,Pandemics and Public Health,1,4,11816,0.339
+MDLZ,2025,Governance and Shareholder Structure,1,3,11816,0.254
+MDLZ,2025,Human Rights and Social Issues,1,8,11816,0.677
+TSN,2021,Macroeconomic and Market Conditions,1,22,9122,2.412
+TSN,2021,Commodity and Input Prices,1,29,9122,3.179
+TSN,2021,Competition,1,24,9122,2.631
+TSN,2021,"Customers, Retail and Distribution Channels",1,16,9122,1.754
+TSN,2021,Consumer Preferences and Health Trends,1,15,9122,1.644
+TSN,2021,Reputation and Brand,1,26,9122,2.85
+TSN,2021,Regulation and Legal,1,37,9122,4.056
+TSN,2021,Tax,1,4,9122,0.439
+TSN,2021,Cybersecurity and Data Privacy,1,8,9122,0.877
+TSN,2021,AI and Technological Change,0,0,9122,0.0
+TSN,2021,Intellectual Property,1,12,9122,1.316
+TSN,2021,Geopolitics,1,3,9122,0.329
+TSN,2021,Trade,1,6,9122,0.658
+TSN,2021,Climate and Environment,1,13,9122,1.425
+TSN,2021,Operations and Supply Chain,1,25,9122,2.741
+TSN,2021,"Product Safety, Quality and Liability",1,15,9122,1.644
+TSN,2021,Agricultural and Biological Hazards,1,13,9122,1.425
+TSN,2021,Financial Resilience,1,36,9122,3.947
+TSN,2021,Strategic Transactions and Transformation,1,18,9122,1.973
+TSN,2021,Human Capital and Labor,1,16,9122,1.754
+TSN,2021,Pandemics and Public Health,1,29,9122,3.179
+TSN,2021,Governance and Shareholder Structure,1,2,9122,0.219
+TSN,2021,Human Rights and Social Issues,0,0,9122,0.0
+TSN,2022,Macroeconomic and Market Conditions,1,26,9697,2.681
+TSN,2022,Commodity and Input Prices,1,31,9697,3.197
+TSN,2022,Competition,1,24,9697,2.475
+TSN,2022,"Customers, Retail and Distribution Channels",1,16,9697,1.65
+TSN,2022,Consumer Preferences and Health Trends,1,14,9697,1.444
+TSN,2022,Reputation and Brand,1,27,9697,2.784
+TSN,2022,Regulation and Legal,1,39,9697,4.022
+TSN,2022,Tax,1,5,9697,0.516
+TSN,2022,Cybersecurity and Data Privacy,1,9,9697,0.928
+TSN,2022,AI and Technological Change,0,0,9697,0.0
+TSN,2022,Intellectual Property,1,12,9697,1.237
+TSN,2022,Geopolitics,1,5,9697,0.516
+TSN,2022,Trade,1,6,9697,0.619
+TSN,2022,Climate and Environment,1,14,9697,1.444
+TSN,2022,Operations and Supply Chain,1,21,9697,2.166
+TSN,2022,"Product Safety, Quality and Liability",1,16,9697,1.65
+TSN,2022,Agricultural and Biological Hazards,1,13,9697,1.341
+TSN,2022,Financial Resilience,1,35,9697,3.609
+TSN,2022,Strategic Transactions and Transformation,1,18,9697,1.856
+TSN,2022,Human Capital and Labor,1,20,9697,2.062
+TSN,2022,Pandemics and Public Health,1,25,9697,2.578
+TSN,2022,Governance and Shareholder Structure,1,3,9697,0.309
+TSN,2022,Human Rights and Social Issues,0,0,9697,0.0
+TSN,2023,Macroeconomic and Market Conditions,1,25,9642,2.593
+TSN,2023,Commodity and Input Prices,1,33,9642,3.423
+TSN,2023,Competition,1,24,9642,2.489
+TSN,2023,"Customers, Retail and Distribution Channels",1,16,9642,1.659
+TSN,2023,Consumer Preferences and Health Trends,1,14,9642,1.452
+TSN,2023,Reputation and Brand,1,27,9642,2.8
+TSN,2023,Regulation and Legal,1,40,9642,4.149
+TSN,2023,Tax,1,5,9642,0.519
+TSN,2023,Cybersecurity and Data Privacy,1,12,9642,1.245
+TSN,2023,AI and Technological Change,0,0,9642,0.0
+TSN,2023,Intellectual Property,1,13,9642,1.348
+TSN,2023,Geopolitics,1,5,9642,0.519
+TSN,2023,Trade,1,5,9642,0.519
+TSN,2023,Climate and Environment,1,15,9642,1.556
+TSN,2023,Operations and Supply Chain,1,19,9642,1.971
+TSN,2023,"Product Safety, Quality and Liability",1,16,9642,1.659
+TSN,2023,Agricultural and Biological Hazards,1,13,9642,1.348
+TSN,2023,Financial Resilience,1,35,9642,3.63
+TSN,2023,Strategic Transactions and Transformation,1,18,9642,1.867
+TSN,2023,Human Capital and Labor,1,16,9642,1.659
+TSN,2023,Pandemics and Public Health,1,20,9642,2.074
+TSN,2023,Governance and Shareholder Structure,1,3,9642,0.311
+TSN,2023,Human Rights and Social Issues,0,0,9642,0.0
+TSN,2024,Macroeconomic and Market Conditions,1,17,7324,2.321
+TSN,2024,Commodity and Input Prices,1,31,7324,4.233
+TSN,2024,Competition,1,22,7324,3.004
+TSN,2024,"Customers, Retail and Distribution Channels",1,9,7324,1.229
+TSN,2024,Consumer Preferences and Health Trends,1,10,7324,1.365
+TSN,2024,Reputation and Brand,1,22,7324,3.004
+TSN,2024,Regulation and Legal,1,29,7324,3.96
+TSN,2024,Tax,1,2,7324,0.273
+TSN,2024,Cybersecurity and Data Privacy,1,10,7324,1.365
+TSN,2024,AI and Technological Change,1,1,7324,0.137
+TSN,2024,Intellectual Property,1,11,7324,1.502
+TSN,2024,Geopolitics,1,2,7324,0.273
+TSN,2024,Trade,1,4,7324,0.546
+TSN,2024,Climate and Environment,1,13,7324,1.775
+TSN,2024,Operations and Supply Chain,1,14,7324,1.912
+TSN,2024,"Product Safety, Quality and Liability",1,11,7324,1.502
+TSN,2024,Agricultural and Biological Hazards,1,10,7324,1.365
+TSN,2024,Financial Resilience,1,29,7324,3.96
+TSN,2024,Strategic Transactions and Transformation,1,13,7324,1.775
+TSN,2024,Human Capital and Labor,1,13,7324,1.775
+TSN,2024,Pandemics and Public Health,1,10,7324,1.365
+TSN,2024,Governance and Shareholder Structure,1,2,7324,0.273
+TSN,2024,Human Rights and Social Issues,1,2,7324,0.273
+TSN,2025,Macroeconomic and Market Conditions,1,19,7507,2.531
+TSN,2025,Commodity and Input Prices,1,32,7507,4.263
+TSN,2025,Competition,1,23,7507,3.064
+TSN,2025,"Customers, Retail and Distribution Channels",1,9,7507,1.199
+TSN,2025,Consumer Preferences and Health Trends,1,10,7507,1.332
+TSN,2025,Reputation and Brand,1,22,7507,2.931
+TSN,2025,Regulation and Legal,1,29,7507,3.863
+TSN,2025,Tax,1,2,7507,0.266
+TSN,2025,Cybersecurity and Data Privacy,1,10,7507,1.332
+TSN,2025,AI and Technological Change,1,1,7507,0.133
+TSN,2025,Intellectual Property,1,11,7507,1.465
+TSN,2025,Geopolitics,1,2,7507,0.266
+TSN,2025,Trade,1,8,7507,1.066
+TSN,2025,Climate and Environment,1,13,7507,1.732
+TSN,2025,Operations and Supply Chain,1,15,7507,1.998
+TSN,2025,"Product Safety, Quality and Liability",1,11,7507,1.465
+TSN,2025,Agricultural and Biological Hazards,1,10,7507,1.332
+TSN,2025,Financial Resilience,1,30,7507,3.996
+TSN,2025,Strategic Transactions and Transformation,1,13,7507,1.732
+TSN,2025,Human Capital and Labor,1,13,7507,1.732
+TSN,2025,Pandemics and Public Health,1,10,7507,1.332
+TSN,2025,Governance and Shareholder Structure,1,2,7507,0.266
+TSN,2025,Human Rights and Social Issues,1,2,7507,0.266

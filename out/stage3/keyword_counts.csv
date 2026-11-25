@@ -1,0 +1,644 @@
+﻿Risk Category,Subcategory,Keyword,Mentions
+Regulation and Legal,General regulation,regulation*,732
+Regulation and Legal,General regulation,regulator*,669
+Regulation and Legal,General regulation,regulatory,631
+Operations and Supply Chain,Suppliers and sourcing,supplier*,538
+Reputation and Brand,Brand image and reputation,reputation*,525
+Operations and Supply Chain,Suppliers and sourcing,supply chain*,441
+Cybersecurity and Data Privacy,Cyber threats,cyber*,386
+Climate and Environment,Physical climate risk,climate change,335
+Regulation and Legal,General regulation,laws and regulations,306
+Commodity and Input Prices,General input costs,commodity,301
+Competition,Competitive intensity,competitive,298
+Commodity and Input Prices,General input costs,raw material*,293
+Pandemics and Public Health,Pandemics and outbreaks,pandemic*,291
+Strategic Transactions and Transformation,Mergers and acquisitions,acquisition*,290
+Intellectual Property,IP protection,intellectual property,280
+Consumer Preferences and Health Trends,Changing preferences,consumer preference*,259
+Financial Resilience,Impairments,impairment*,259
+Financial Resilience,Debt and liquidity,debt,252
+Pandemics and Public Health,Pandemics and outbreaks,covid*,251
+"Customers, Retail and Distribution Channels",Bottlers and distributors,bottling partner*,237
+Regulation and Legal,Litigation,litigation,229
+Macroeconomic and Market Conditions,Inflation,inflation,215
+Strategic Transactions and Transformation,Divestitures and separations,divest*,212
+Competition,Competitive intensity,competition,206
+Financial Resilience,Impairments,goodwill,202
+Commodity and Input Prices,General input costs,commodities,188
+Macroeconomic and Market Conditions,Interest rates and financial markets,interest rate*,177
+Financial Resilience,Pensions and benefit obligations,pension*,177
+Competition,Competitive intensity,competitor*,176
+"Product Safety, Quality and Liability",Recalls and quality,recall*,171
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,economic condition*,164
+Commodity and Input Prices,Packaging materials,packaging material*,161
+Financial Resilience,Impairments,intangible asset*,161
+Cybersecurity and Data Privacy,Data privacy,privacy,161
+Strategic Transactions and Transformation,Divestitures and separations,divestiture*,156
+Climate and Environment,Physical climate risk,natural disaster*,156
+"Customers, Retail and Distribution Channels",Bottlers and distributors,distributor*,155
+Trade,Tariffs and duties,tariff*,154
+Competition,Competitive intensity,market share,149
+Macroeconomic and Market Conditions,Foreign exchange,exchange rate*,148
+Commodity and Input Prices,Hedging,hedg*,145
+Reputation and Brand,Brand image and reputation,brand image,142
+Cybersecurity and Data Privacy,IT systems and outages,information technology system*,141
+Financial Resilience,Debt and liquidity,liquidity,140
+Geopolitics,Specific regions,russia*,139
+Competition,Private label,private label*,130
+Competition,Private label,private-label,130
+Agricultural and Biological Hazards,Crops and harvests,agricultural,130
+Cybersecurity and Data Privacy,Data privacy,data protection,123
+Geopolitics,Specific regions,ukraine,123
+Competition,Competitive intensity,compete*,122
+Geopolitics,Political instability,geopolitical,118
+Financial Resilience,Debt and liquidity,indebtedness,117
+Trade,Imports and exports,export,117
+Operations and Supply Chain,Logistics,transportation,117
+Reputation and Brand,Publicity and social media,negative publicity,114
+Financial Resilience,Debt and liquidity,borrowing*,108
+Cybersecurity and Data Privacy,IT systems and outages,information system*,108
+Climate and Environment,Transition risk and carbon,emissions,107
+Trade,Imports and exports,import,106
+Human Capital and Labor,Labor market and costs,labor shortage*,102
+Commodity and Input Prices,General input costs,commodity price*,101
+Commodity and Input Prices,General input costs,input cost*,97
+Regulation and Legal,"Food, nutrition and ingredient regulation",labeling,97
+"Product Safety, Quality and Liability",Product liability,product liability,96
+Consumer Preferences and Health Trends,Changing preferences,consumer demand,96
+Financial Resilience,Debt and liquidity,credit rating*,95
+"Customers, Retail and Distribution Channels",Customer concentration,significant customer*,93
+Intellectual Property,IP protection,trademark*,91
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,recession*,90
+Reputation and Brand,Brand image and reputation,reputational,88
+Cybersecurity and Data Privacy,Cyber threats,security breach*,87
+Cybersecurity and Data Privacy,Data privacy,personal data,86
+Macroeconomic and Market Conditions,Interest rates and financial markets,capital market*,82
+Strategic Transactions and Transformation,Mergers and acquisitions,acquired business*,82
+Reputation and Brand,Publicity and social media,adverse publicity,82
+Cybersecurity and Data Privacy,IT systems and outages,third-party service provider*,81
+Macroeconomic and Market Conditions,Foreign exchange,foreign currency,79
+Tax,Tax law changes,tax rate*,78
+Financial Resilience,Impairments,indefinite-lived,78
+"Customers, Retail and Distribution Channels",Retail consolidation and bargaining power,retail customer*,77
+Financial Resilience,Pensions and benefit obligations,defined benefit,75
+Geopolitics,War and armed conflict,war,74
+"Customers, Retail and Distribution Channels",Channel shifts,e-commerce,73
+Commodity and Input Prices,Agricultural commodities,sugar,72
+Commodity and Input Prices,Agricultural commodities,wheat,71
+"Product Safety, Quality and Liability",Contamination and hazards,contaminat*,71
+Climate and Environment,Transition risk and carbon,greenhouse gas,71
+Climate and Environment,Physical climate risk,extreme weather,71
+Consumer Preferences and Health Trends,Changing preferences,changes in consumer,71
+Macroeconomic and Market Conditions,Interest rates and financial markets,financial market*,69
+Geopolitics,War and armed conflict,terroris*,69
+Financial Resilience,Shareholder returns,dividend*,68
+Tax,Tax law changes,tax law*,67
+Strategic Transactions and Transformation,Restructuring and cost programs,cost savings,66
+Regulation and Legal,Litigation,lawsuit*,65
+Human Capital and Labor,Unions and labor relations,strikes,64
+Financial Resilience,Impairments,carrying value*,64
+AI and Technological Change,Artificial intelligence,artificial intelligence,64
+Human Capital and Labor,Talent and key personnel,key personnel,62
+Operations and Supply Chain,Suppliers and sourcing,vendor*,62
+Regulation and Legal,General regulation,legislation,62
+Cybersecurity and Data Privacy,Data privacy,data privacy,61
+Commodity and Input Prices,Agricultural commodities,dairy,61
+Consumer Preferences and Health Trends,Health and wellness,nutrition*,59
+Macroeconomic and Market Conditions,Inflation,inflationary,59
+Macroeconomic and Market Conditions,Emerging markets,emerging market*,59
+Macroeconomic and Market Conditions,Interest rates and financial markets,credit market*,57
+Commodity and Input Prices,Agricultural commodities,corn,56
+Intellectual Property,IP protection,patent*,56
+Human Rights and Social Issues,Labor rights in supply chain,human rights,56
+"Customers, Retail and Distribution Channels",Bottlers and distributors,bottler*,56
+Climate and Environment,Physical climate risk,weather condition*,55
+Trade,Trade policy and agreements,trade barrier*,55
+Regulation and Legal,Litigation,legal proceeding*,55
+Climate and Environment,"Nature, water and waste",recycl*,54
+Strategic Transactions and Transformation,Strategy execution,strategic initiative*,54
+Regulation and Legal,Litigation,legal claim*,54
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,consumer spending,53
+Financial Resilience,Debt and liquidity,downgrade*,53
+Operations and Supply Chain,Logistics,logistic*,52
+Commodity and Input Prices,Energy and transport costs,energy cost*,51
+Strategic Transactions and Transformation,Mergers and acquisitions,strategic transaction*,51
+Strategic Transactions and Transformation,Restructuring and cost programs,restructuring,51
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,consumer confidence,51
+Financial Resilience,Counterparty risk,counterparties,51
+"Product Safety, Quality and Liability",Product liability,liability claim*,50
+Human Capital and Labor,Talent and key personnel,talent,50
+"Customers, Retail and Distribution Channels",Retail consolidation and bargaining power,shelf space,49
+Commodity and Input Prices,Agricultural commodities,poultry,48
+Consumer Preferences and Health Trends,Changing preferences,changing consumer,48
+Intellectual Property,IP protection,trade secret*,48
+"Customers, Retail and Distribution Channels",Channel shifts,foodservice,47
+Regulation and Legal,General regulation,legislative,47
+Financial Resilience,Debt and liquidity,covenant*,47
+"Product Safety, Quality and Liability",Recalls and quality,food safety,47
+Intellectual Property,IP protection,copyright*,47
+Operations and Supply Chain,Disruptions and shortages,supply chain disruption*,47
+Reputation and Brand,Publicity and social media,social media,47
+Financial Resilience,Debt and liquidity,commercial paper,46
+"Product Safety, Quality and Liability",Contamination and hazards,mislabel*,46
+Agricultural and Biological Hazards,Animal diseases and welfare,livestock,46
+"Product Safety, Quality and Liability",Contamination and hazards,adulterat*,45
+"Product Safety, Quality and Liability",Recalls and quality,product quality,45
+Geopolitics,War and armed conflict,military conflict*,45
+Reputation and Brand,Stakeholder expectations,esg,45
+Human Capital and Labor,Unions and labor relations,collective bargaining,45
+Human Capital and Labor,Talent and key personnel,management team,44
+Human Capital and Labor,Workplace health and safety,health and safety,44
+Regulation and Legal,Anti-corruption and ethics,corruption,43
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,economic uncertainty,43
+Reputation and Brand,Brand image and reputation,brand value,43
+Financial Resilience,Debt and liquidity,refinanc*,42
+Operations and Supply Chain,Suppliers and sourcing,co-manufactur*,42
+Human Capital and Labor,Labor market and costs,benefit cost*,42
+Geopolitics,War and armed conflict,geopolitical conflict*,42
+"Product Safety, Quality and Liability",Recalls and quality,product safety,42
+Commodity and Input Prices,Agricultural commodities,cocoa,42
+Human Capital and Labor,Talent and key personnel,key employee*,41
+Regulation and Legal,Antitrust,antitrust,41
+Operations and Supply Chain,Disruptions and shortages,business disruption*,40
+Climate and Environment,Physical climate risk,weather event*,40
+Financial Resilience,Pensions and benefit obligations,multiemployer,40
+Operations and Supply Chain,Logistics,warehous*,39
+Operations and Supply Chain,Suppliers and sourcing,contract manufactur*,39
+Human Capital and Labor,Talent and key personnel,recruit*,38
+Human Capital and Labor,Labor market and costs,labor cost*,37
+Intellectual Property,Infringement and counterfeiting,infringe*,37
+Competition,Innovation pressure,product innovation,37
+Financial Resilience,Counterparty risk,financial institution*,37
+Human Capital and Labor,Unions and labor relations,work stoppage*,37
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,economic downturn*,36
+Strategic Transactions and Transformation,Divestitures and separations,the separation,36
+Geopolitics,Specific regions,middle east,36
+Strategic Transactions and Transformation,Restructuring and cost programs,productivity initiative*,36
+Macroeconomic and Market Conditions,Foreign exchange,currency fluctuation*,35
+Cybersecurity and Data Privacy,Cyber threats,ransomware,35
+Trade,Imports and exports,export control*,35
+Trade,Trade policy and agreements,trade polic*,35
+Financial Resilience,Debt and liquidity,access to capital,35
+Strategic Transactions and Transformation,Mergers and acquisitions,merger*,35
+"Customers, Retail and Distribution Channels",Customer concentration,largest customer*,34
+Climate and Environment,"Nature, water and waste",environmental law*,34
+Cybersecurity and Data Privacy,Cyber threats,unauthorized access,34
+Human Capital and Labor,Labor market and costs,labor market*,34
+Operations and Supply Chain,Manufacturing,manufacturing facilit*,34
+Regulation and Legal,Anti-corruption and ethics,anti-bribery,34
+Regulation and Legal,Anti-corruption and ethics,bribery,34
+Strategic Transactions and Transformation,Mergers and acquisitions,synerg*,33
+Strategic Transactions and Transformation,Mergers and acquisitions,successfully integrate,33
+"Product Safety, Quality and Liability",Contamination and hazards,tamper*,33
+Consumer Preferences and Health Trends,Health and wellness,obesity,33
+Macroeconomic and Market Conditions,Foreign exchange,foreign exchange,33
+Commodity and Input Prices,Agricultural commodities,vegetable oil*,33
+AI and Technological Change,System implementation,erp,33
+Tax,Tax disputes and audits,irs,33
+Operations and Supply Chain,Manufacturing,production facilit*,32
+Commodity and Input Prices,Agricultural commodities,pork,32
+Commodity and Input Prices,Agricultural commodities,soybean*,32
+Intellectual Property,Licensing,licensing agreement*,32
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,unemployment,32
+Macroeconomic and Market Conditions,Emerging markets,developing market*,32
+Commodity and Input Prices,Agricultural commodities,grains,31
+Regulation and Legal,Antitrust,competition law*,31
+Commodity and Input Prices,Agricultural commodities,beef,30
+Commodity and Input Prices,General input costs,price volatility,30
+Reputation and Brand,Marketing effectiveness,marketing investment*,30
+Cybersecurity and Data Privacy,Cyber threats,computer virus*,30
+Tax,Tax law changes,effective tax rate,30
+Climate and Environment,Transition risk and carbon,carbon tax*,30
+Intellectual Property,Licensing,royalt*,30
+Commodity and Input Prices,Energy and transport costs,natural gas,30
+Financial Resilience,Counterparty risk,counterparty,30
+Governance and Shareholder Structure,Stock price and listing,price of our common stock,30
+Human Capital and Labor,Unions and labor relations,labor union*,30
+Human Capital and Labor,Unions and labor relations,unions,30
+Tax,International tax,repatriat*,29
+Commodity and Input Prices,General input costs,cost inflation,29
+Cybersecurity and Data Privacy,Cyber threats,phishing,29
+Regulation and Legal,Litigation,deceptive,29
+Commodity and Input Prices,Agricultural commodities,coffee,29
+Commodity and Input Prices,Agricultural commodities,sweetener*,29
+Intellectual Property,Infringement and counterfeiting,misappropriat*,29
+Consumer Preferences and Health Trends,Health and wellness,nutritional,28
+Pandemics and Public Health,Pandemics and outbreaks,epidemic*,28
+Competition,Private label,own brand*,28
+Operations and Supply Chain,Manufacturing,fire,27
+Climate and Environment,Physical climate risk,adverse weather,27
+Macroeconomic and Market Conditions,Interest rates and financial markets,market volatility,27
+Climate and Environment,Sustainability goals,sustainability goal*,27
+Governance and Shareholder Structure,Internal controls,internal control over financial reporting,27
+Tax,International tax,oecd,26
+Consumer Preferences and Health Trends,Changing preferences,dietary habit*,25
+Operations and Supply Chain,Disruptions and shortages,business interruption*,25
+Cybersecurity and Data Privacy,IT systems and outages,system failure*,25
+Climate and Environment,Physical climate risk,water scarcity,25
+Reputation and Brand,Brand image and reputation,perception of our brand*,25
+Macroeconomic and Market Conditions,Inflation,deflation*,25
+Agricultural and Biological Hazards,Animal diseases and welfare,animal welfare,25
+"Customers, Retail and Distribution Channels",Channel shifts,away-from-home,25
+Geopolitics,Political instability,political condition*,25
+Geopolitics,Political instability,nationaliz*,25
+Cybersecurity and Data Privacy,Cyber threats,hacker*,25
+Geopolitics,Political instability,political unrest,25
+Human Capital and Labor,Unions and labor relations,labor unrest,25
+Reputation and Brand,Boycotts and activism,boycott*,25
+Financial Resilience,Debt and liquidity,rating agenc*,25
+Financial Resilience,Debt and liquidity,cost of capital,24
+Trade,Tariffs and duties,retaliatory,24
+Tax,Tax disputes and audits,tax audit*,24
+Governance and Shareholder Structure,Internal controls,internal controls,23
+Operations and Supply Chain,Manufacturing,production capacity,23
+Operations and Supply Chain,Manufacturing,fires,23
+Geopolitics,Sanctions,economic sanction*,23
+Operations and Supply Chain,Manufacturing,manufacturing operation*,22
+Commodity and Input Prices,Energy and transport costs,transportation cost*,22
+Geopolitics,Political instability,expropriat*,22
+Commodity and Input Prices,General input costs,input cost inflation,21
+Reputation and Brand,Publicity and social media,misinformation,21
+Operations and Supply Chain,Suppliers and sourcing,third-party manufactur*,21
+Cybersecurity and Data Privacy,Cyber threats,denial of service,21
+Human Capital and Labor,Unions and labor relations,labor relations,21
+Climate and Environment,"Nature, water and waste",deforestation,21
+Consumer Preferences and Health Trends,Health and wellness,health and wellness,20
+"Customers, Retail and Distribution Channels",Customer concentration,walmart,20
+Operations and Supply Chain,Manufacturing,explosion*,20
+Regulation and Legal,Anti-corruption and ethics,anti-corruption,20
+AI and Technological Change,Technological change,new technolog*,20
+Financial Resilience,Debt and liquidity,highly leveraged,20
+Geopolitics,Specific regions,taiwan,20
+AI and Technological Change,Automation and digital transformation,data analytics,20
+Operations and Supply Chain,Logistics,shipping,20
+Human Capital and Labor,Talent and key personnel,attract and retain,20
+Competition,Innovation pressure,new product introduction*,20
+Cybersecurity and Data Privacy,Data privacy,personal information,20
+Climate and Environment,Transition risk and carbon,ghg,20
+Climate and Environment,Physical climate risk,flood*,20
+Cybersecurity and Data Privacy,Data privacy,ccpa,20
+Commodity and Input Prices,General input costs,commodity cost*,19
+Trade,Trade policy and agreements,trade dispute*,19
+Regulation and Legal,"Food, nutrition and ingredient regulation",food and drug administration,19
+Cybersecurity and Data Privacy,Data privacy,general data protection regulation,19
+Agricultural and Biological Hazards,Crops and harvests,pests,19
+Climate and Environment,Physical climate risk,drought*,19
+AI and Technological Change,Artificial intelligence,machine learning,19
+Commodity and Input Prices,Energy and transport costs,diesel,19
+Commodity and Input Prices,Energy and transport costs,electricity,19
+Human Capital and Labor,Talent and key personnel,senior management,18
+Human Capital and Labor,Workplace health and safety,occupational safety,18
+Reputation and Brand,Stakeholder expectations,stakeholder expectation*,18
+Operations and Supply Chain,Manufacturing,capacity constraint*,18
+Financial Resilience,Debt and liquidity,revolving credit,18
+Climate and Environment,Sustainability goals,environmental goal*,18
+Operations and Supply Chain,Logistics,freight,18
+"Customers, Retail and Distribution Channels",Retail consolidation and bargaining power,retail consolidation,18
+Geopolitics,Sanctions,trade sanction*,18
+Pandemics and Public Health,Public health measures,public health,17
+Commodity and Input Prices,Packaging materials,aluminum,17
+Competition,Price and promotion pressure,promotional activit*,17
+Consumer Preferences and Health Trends,Changing preferences,shifts in consumer,17
+Financial Resilience,Shareholder returns,share repurchase*,17
+AI and Technological Change,Technological change,technological advance*,17
+Geopolitics,War and armed conflict,acts of war,17
+"Customers, Retail and Distribution Channels",Channel shifts,discounter*,17
+Cybersecurity and Data Privacy,Cyber threats,malware,17
+Pandemics and Public Health,Public health measures,vaccine*,16
+"Product Safety, Quality and Liability",Product liability,spoilage,16
+Commodity and Input Prices,Agricultural commodities,tomatoes,16
+"Product Safety, Quality and Liability",Contamination and hazards,pfas,16
+Agricultural and Biological Hazards,Crops and harvests,crop disease*,16
+Geopolitics,War and armed conflict,international conflict*,16
+Regulation and Legal,Anti-corruption and ethics,fcpa,16
+Financial Resilience,Debt and liquidity,credit facilit*,16
+Financial Resilience,Losses and going concern,additional financing,15
+Competition,Private label,store brand*,15
+Strategic Transactions and Transformation,Mergers and acquisitions,integrate acquired,15
+Consumer Preferences and Health Trends,Health and wellness,sodium,15
+"Customers, Retail and Distribution Channels",Retail consolidation and bargaining power,negotiating strength,15
+Operations and Supply Chain,Suppliers and sourcing,single supplier*,15
+Human Capital and Labor,Labor market and costs,employee benefit*,15
+"Customers, Retail and Distribution Channels",Bottlers and distributors,independent distributor*,15
+Regulation and Legal,Packaging regulation,single-use plastic*,15
+Human Capital and Labor,Unions and labor relations,labor strike*,15
+Strategic Transactions and Transformation,Strategy execution,growth strateg*,15
+Commodity and Input Prices,Packaging materials,plastic packaging,15
+Cybersecurity and Data Privacy,Cyber threats,data breach*,15
+Macroeconomic and Market Conditions,Foreign exchange,devaluation*,15
+Human Capital and Labor,Talent and key personnel,succession,15
+Financial Resilience,Counterparty risk,credit risk,15
+Intellectual Property,Infringement and counterfeiting,counterfeit*,15
+Regulation and Legal,Marketing and advertising restrictions,proposition 65,15
+"Product Safety, Quality and Liability",Contamination and hazards,pathogen*,15
+Climate and Environment,Transition risk and carbon,carbon pric*,14
+Consumer Preferences and Health Trends,Changing preferences,consumption pattern*,14
+Commodity and Input Prices,Agricultural commodities,potatoes,14
+Pandemics and Public Health,Pandemics and outbreaks,outbreak of disease,14
+Cybersecurity and Data Privacy,Data privacy,gdpr,14
+Tax,Tax disputes and audits,internal revenue service,14
+Governance and Shareholder Structure,Stock price and listing,delist*,14
+Trade,Trade policy and agreements,trade relation*,14
+Strategic Transactions and Transformation,Restructuring and cost programs,cost-saving,13
+Cybersecurity and Data Privacy,Cyber threats,hacking,13
+Operations and Supply Chain,Manufacturing,manufacturing capacity,13
+"Product Safety, Quality and Liability",Contamination and hazards,allergen*,13
+AI and Technological Change,System implementation,enterprise resource planning,13
+Trade,Imports and exports,imports,13
+Trade,Trade policy and agreements,trade agreement*,13
+Human Capital and Labor,Talent and key personnel,skilled employee*,13
+Regulation and Legal,Anti-corruption and ethics,foreign corrupt practices,13
+Reputation and Brand,Publicity and social media,influencer*,13
+"Customers, Retail and Distribution Channels",Channel shifts,online retail*,13
+Commodity and Input Prices,Agricultural commodities,oats,12
+Intellectual Property,Licensing,license agreement*,12
+Regulation and Legal,General regulation,government action*,12
+Intellectual Property,Licensing,licensing arrangement*,12
+Climate and Environment,Physical climate risk,climate risk*,12
+Human Rights and Social Issues,Responsible sourcing and farmers,ethical sourcing,12
+Agricultural and Biological Hazards,Agricultural inputs and GMO,genetically modified,12
+Cybersecurity and Data Privacy,IT systems and outages,service interruption*,12
+Cybersecurity and Data Privacy,Cyber threats,social engineering,12
+AI and Technological Change,Automation and digital transformation,digital transformation,12
+Pandemics and Public Health,Public health measures,travel restriction*,12
+Human Capital and Labor,Workplace health and safety,employee safety,12
+"Customers, Retail and Distribution Channels",Channel shifts,club store*,12
+Regulation and Legal,Packaging regulation,extended producer responsibility,12
+Climate and Environment,Physical climate risk,climate-related,12
+"Customers, Retail and Distribution Channels",Customer concentration,key customer*,12
+Tax,Tax disputes and audits,tax authorit*,12
+Climate and Environment,Sustainability disclosure rules,sustainability reporting,12
+Consumer Preferences and Health Trends,Value seeking and price sensitivity,affordability,12
+Climate and Environment,Sustainability goals,esg goal*,12
+Commodity and Input Prices,General input costs,cost of goods sold,11
+Commodity and Input Prices,Packaging materials,steel,11
+AI and Technological Change,Technological change,emerging technolog*,11
+Governance and Shareholder Structure,Stock price and listing,market price of our,11
+"Customers, Retail and Distribution Channels",Channel shifts,convenience store*,11
+Geopolitics,Sanctions,international sanction*,11
+Geopolitics,Political instability,political instability,11
+Trade,Imports and exports,cross-border,11
+Climate and Environment,Physical climate risk,hurricane*,11
+Tax,International tax,global minimum tax,11
+Tax,International tax,transfer pricing,11
+Human Rights and Social Issues,Labor rights in supply chain,forced labor,11
+Regulation and Legal,Sugar and food taxes,excise tax*,11
+Regulation and Legal,Litigation,class action*,11
+Strategic Transactions and Transformation,Restructuring and cost programs,reorganization,10
+Strategic Transactions and Transformation,Divestitures and separations,spinoff*,10
+"Product Safety, Quality and Liability",Recalls and quality,quality issue*,10
+Cybersecurity and Data Privacy,IT systems and outages,cloud-based,10
+Human Capital and Labor,Labor market and costs,wages,10
+Human Capital and Labor,Labor market and costs,health care cost*,10
+Cybersecurity and Data Privacy,Cyber threats,security incident*,10
+Consumer Preferences and Health Trends,Changing preferences,shift in consumer,10
+Commodity and Input Prices,Packaging materials,resin*,10
+Human Capital and Labor,Labor market and costs,wage rate*,10
+Human Capital and Labor,Labor market and costs,labor availability,10
+"Customers, Retail and Distribution Channels",Channel shifts,dollar store*,10
+"Customers, Retail and Distribution Channels",Customer concentration,wal-mart,10
+Pandemics and Public Health,Public health measures,quarantine*,10
+Climate and Environment,"Nature, water and waste",land use,10
+Human Rights and Social Issues,Responsible sourcing and farmers,living income,10
+Commodity and Input Prices,Hedging,forward contract*,10
+Consumer Preferences and Health Trends,Demographics,demographic*,10
+Geopolitics,Political instability,civil unrest,10
+Intellectual Property,IP protection,trade dress,10
+Tax,Tax disputes and audits,tax dispute*,10
+Strategic Transactions and Transformation,Restructuring and cost programs,transformation initiative*,10
+Human Rights and Social Issues,Communities,social license,10
+Reputation and Brand,Marketing effectiveness,sponsorship*,10
+Geopolitics,Sanctions,sanctions against,10
+Tax,International tax,base erosion,10
+Climate and Environment,"Nature, water and waste",water use,10
+Climate and Environment,Physical climate risk,water availability,10
+"Customers, Retail and Distribution Channels",Channel shifts,direct-to-consumer,10
+Trade,Trade policy and agreements,trade restriction*,10
+AI and Technological Change,Technological change,technological development*,9
+Financial Resilience,Shareholder returns,stock repurchase*,9
+AI and Technological Change,Automation and digital transformation,automation,9
+Climate and Environment,Transition risk and carbon,carbon emission*,9
+Consumer Preferences and Health Trends,GLP-1 and weight-loss drugs,weight loss drug*,9
+Consumer Preferences and Health Trends,GLP-1 and weight-loss drugs,weight-loss drug*,9
+Pandemics and Public Health,Pandemics and outbreaks,disease outbreak*,9
+Financial Resilience,Losses and going concern,additional capital,9
+Climate and Environment,"Nature, water and waste",eudr,9
+Pandemics and Public Health,Pandemics and outbreaks,outbreaks of disease,9
+Pandemics and Public Health,Pandemics and outbreaks,influenza,9
+Macroeconomic and Market Conditions,Inflation,hyperinflation*,9
+Tax,Tax law changes,tax legislation,9
+Strategic Transactions and Transformation,Divestitures and separations,disposition*,8
+Operations and Supply Chain,Disruptions and shortages,supply disruption*,8
+Regulation and Legal,Litigation,consumer protection,8
+Regulation and Legal,Antitrust,federal trade commission,8
+AI and Technological Change,Automation and digital transformation,digitalization,8
+Governance and Shareholder Structure,Activism and control,activist shareholder*,8
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,economic slowdown*,8
+Financial Resilience,Pensions and benefit obligations,postretirement,8
+Geopolitics,Sanctions,sanctions imposed,8
+Geopolitics,War and armed conflict,invasion,8
+Human Capital and Labor,Talent and key personnel,executive officer*,8
+Cybersecurity and Data Privacy,Data privacy,california consumer privacy act,8
+Tax,Tax disputes and audits,tax court,8
+Climate and Environment,Physical climate risk,wildfire*,8
+Tax,International tax,pillar two,8
+Climate and Environment,"Nature, water and waste",environmental regulation*,8
+Consumer Preferences and Health Trends,Value seeking and price sensitivity,price sensitiv*,7
+"Product Safety, Quality and Liability",Contamination and hazards,foreign material*,7
+Tax,Tax law changes,tax polic*,7
+Commodity and Input Prices,Agricultural commodities,almond*,7
+Macroeconomic and Market Conditions,Foreign exchange,currency translation,7
+Climate and Environment,Sustainability disclosure rules,corporate sustainability reporting directive,7
+Consumer Preferences and Health Trends,Plant-based and alternatives,plant-based,7
+Trade,Tariffs and duties,import dut*,7
+Climate and Environment,"Nature, water and waste",biodiversity,7
+Cybersecurity and Data Privacy,Data privacy,consumer data,7
+Geopolitics,War and armed conflict,regional conflict*,7
+Trade,Imports and exports,imported,6
+Commodity and Input Prices,Hedging,derivative instrument*,6
+Regulation and Legal,"Food, nutrition and ingredient regulation",front-of-pack,6
+Geopolitics,War and armed conflict,hostilities,6
+Consumer Preferences and Health Trends,Changing preferences,consumer trend*,6
+Pandemics and Public Health,Pandemics and outbreaks,coronavirus,6
+Strategic Transactions and Transformation,Restructuring and cost programs,productivity program*,6
+"Product Safety, Quality and Liability",Contamination and hazards,undeclared,6
+Human Rights and Social Issues,Labor rights in supply chain,uflpa,6
+Operations and Supply Chain,Manufacturing,production plant*,6
+Operations and Supply Chain,Suppliers and sourcing,limited number of supplier*,6
+AI and Technological Change,Automation and digital transformation,digital tool*,6
+Tax,Tax law changes,tax reform,6
+"Product Safety, Quality and Liability",Product liability,illness or injury,5
+Regulation and Legal,"Food, nutrition and ingredient regulation",food safety modernization act,5
+Agricultural and Biological Hazards,Crops and harvests,crops,5
+Competition,Private label,retailer brand*,5
+Regulation and Legal,General regulation,government polic*,5
+Climate and Environment,Physical climate risk,water stress,5
+Pandemics and Public Health,Public health measures,vaccination*,5
+Regulation and Legal,Packaging regulation,epr,5
+Competition,Competitive intensity,regional brand*,5
+Reputation and Brand,Brand image and reputation,brand equity,5
+Consumer Preferences and Health Trends,Changing preferences,eating habit*,5
+Operations and Supply Chain,Manufacturing,production line*,5
+Regulation and Legal,"Food, nutrition and ingredient regulation",labelling,5
+Commodity and Input Prices,Agricultural commodities,peanut*,5
+Agricultural and Biological Hazards,Crops and harvests,crop yield*,5
+Operations and Supply Chain,Disruptions and shortages,supply constraint*,5
+Geopolitics,War and armed conflict,armed conflict*,5
+AI and Technological Change,System implementation,system implementation*,5
+AI and Technological Change,Artificial intelligence,ai,5
+"Product Safety, Quality and Liability",Recalls and quality,market withdrawal*,5
+Commodity and Input Prices,Agricultural commodities,flour,5
+Regulation and Legal,Antitrust,competition authorit*,5
+Financial Resilience,Debt and liquidity,financial leverage,5
+Commodity and Input Prices,Packaging materials,cardboard,5
+Commodity and Input Prices,Energy and transport costs,oil price*,5
+Agricultural and Biological Hazards,Crops and harvests,crop failure*,5
+Agricultural and Biological Hazards,Crops and harvests,infestation*,5
+Agricultural and Biological Hazards,Crops and harvests,pest infestation*,5
+Agricultural and Biological Hazards,Crops and harvests,plant disease*,5
+Regulation and Legal,Antitrust,anti-trust,5
+Governance and Shareholder Structure,Internal controls,material weakness*,5
+Operations and Supply Chain,Disruptions and shortages,material shortage*,5
+Commodity and Input Prices,Agricultural commodities,eggs,5
+Reputation and Brand,Brand image and reputation,brand loyalty,5
+Human Capital and Labor,Culture and DEI,corporate culture,5
+Consumer Preferences and Health Trends,Changing preferences,consumer taste*,5
+Consumer Preferences and Health Trends,Health and wellness,artificial ingredient*,5
+"Product Safety, Quality and Liability",Contamination and hazards,bisphenol,5
+"Product Safety, Quality and Liability",Contamination and hazards,bpa,5
+AI and Technological Change,Automation and digital transformation,robotic*,5
+Regulation and Legal,Anti-corruption and ethics,misconduct,5
+"Customers, Retail and Distribution Channels",Bottlers and distributors,bottling system,5
+Climate and Environment,"Nature, water and waste",water usage,5
+Human Rights and Social Issues,Labor rights in supply chain,child labor,5
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,discretionary spending,5
+"Customers, Retail and Distribution Channels",Customer concentration,major customer*,5
+Tax,Tax law changes,tax cuts and jobs act,5
+Human Capital and Labor,Workplace health and safety,occupational health,5
+Human Rights and Social Issues,Labor rights in supply chain,labor practices,5
+Human Rights and Social Issues,Labor rights in supply chain,modern slavery,5
+Macroeconomic and Market Conditions,Foreign exchange,strengthening of the u.s. dollar,5
+Financial Resilience,Debt and liquidity,cost of borrowing,5
+Commodity and Input Prices,Hedging,futures contract*,5
+AI and Technological Change,System implementation,system upgrade*,5
+Cybersecurity and Data Privacy,IT systems and outages,cloud service*,5
+Cybersecurity and Data Privacy,Data privacy,data localization,5
+Human Capital and Labor,Culture and DEI,"diversity, equity",5
+Reputation and Brand,Brand image and reputation,brand reputation,5
+Climate and Environment,"Nature, water and waste",packaging waste,5
+Climate and Environment,"Nature, water and waste",pollution,5
+Climate and Environment,Transition risk and carbon,renewable energy,5
+"Customers, Retail and Distribution Channels",Channel shifts,channel shift*,5
+Reputation and Brand,Marketing effectiveness,celebrit*,5
+Intellectual Property,Infringement and counterfeiting,imitation*,5
+Consumer Preferences and Health Trends,Health and wellness,added sugar*,5
+Climate and Environment,"Nature, water and waste",plastic waste,5
+Human Rights and Social Issues,Responsible sourcing and farmers,smallholder*,5
+Climate and Environment,Physical climate risk,severe storm*,5
+Climate and Environment,Transition risk and carbon,net zero,5
+Climate and Environment,Transition risk and carbon,net-zero,5
+Competition,Competitive intensity,new entrant*,5
+Intellectual Property,IP protection,know-how,5
+Geopolitics,Political instability,political uncertainty,5
+Macroeconomic and Market Conditions,Foreign exchange,currency risk*,5
+"Product Safety, Quality and Liability",Product liability,personal injury,5
+Agricultural and Biological Hazards,Animal diseases and welfare,animal disease*,5
+Governance and Shareholder Structure,Activism and control,class b common stock,5
+Governance and Shareholder Structure,Activism and control,voting power,5
+Governance and Shareholder Structure,Internal controls,corporate governance,5
+Regulation and Legal,Marketing and advertising restrictions,marketing to children,5
+Competition,Price and promotion pressure,promotional spending,5
+"Product Safety, Quality and Liability",Contamination and hazards,e. coli,5
+"Product Safety, Quality and Liability",Contamination and hazards,listeria,5
+"Product Safety, Quality and Liability",Contamination and hazards,salmonella,5
+Agricultural and Biological Hazards,Animal diseases and welfare,avian flu,4
+Consumer Preferences and Health Trends,Changing preferences,consumer behavior,4
+Pandemics and Public Health,Public health measures,social distancing,4
+Operations and Supply Chain,Disruptions and shortages,production disruption*,4
+"Product Safety, Quality and Liability",Contamination and hazards,heavy metal*,4
+Climate and Environment,Transition risk and carbon,science based target*,4
+Commodity and Input Prices,Agricultural commodities,palm oil,4
+Financial Resilience,Impairments,write-off*,4
+Human Capital and Labor,Talent and key personnel,qualified personnel,4
+Commodity and Input Prices,Agricultural commodities,cheese,4
+Regulation and Legal,"Food, nutrition and ingredient regulation",supplemental nutrition assistance,4
+Regulation and Legal,Sugar and food taxes,sugar-sweetened beverage*,4
+Operations and Supply Chain,Suppliers and sourcing,sole supplier*,4
+Commodity and Input Prices,Energy and transport costs,energy price*,4
+Operations and Supply Chain,Logistics,port congestion,4
+Trade,Imports and exports,country of origin,4
+Consumer Preferences and Health Trends,Health and wellness,sugar consumption,4
+Commodity and Input Prices,Agricultural commodities,edible oil*,4
+Macroeconomic and Market Conditions,Interest rates and financial markets,monetary policy,4
+AI and Technological Change,Artificial intelligence,algorithm*,4
+Agricultural and Biological Hazards,Animal diseases and welfare,african swine fever,4
+Agricultural and Biological Hazards,Animal diseases and welfare,avian influenza,4
+Agricultural and Biological Hazards,Animal diseases and welfare,foot-and-mouth,4
+Climate and Environment,Sustainability disclosure rules,climate-related disclosure*,4
+Commodity and Input Prices,General input costs,ingredient cost*,4
+Human Rights and Social Issues,Due diligence rules,supply chain due diligence,4
+Pandemics and Public Health,Public health measures,health crises,3
+Competition,Price and promotion pressure,competitive pricing,3
+Financial Resilience,Losses and going concern,going concern,3
+Consumer Preferences and Health Trends,Health and wellness,natural ingredient*,3
+Tax,Tax law changes,inflation reduction act,3
+Geopolitics,Specific regions,israel,3
+Strategic Transactions and Transformation,Strategy execution,strategic plan*,3
+Trade,Imports and exports,exports,3
+Regulation and Legal,"Food, nutrition and ingredient regulation",fda,3
+Macroeconomic and Market Conditions,Economic downturn and consumer spending,disposable income,3
+Regulation and Legal,"Food, nutrition and ingredient regulation",color additive*,3
+Climate and Environment,Transition risk and carbon,scope 3,3
+Trade,Imports and exports,exported,3
+Human Rights and Social Issues,Due diligence rules,corporate sustainability due diligence,3
+Strategic Transactions and Transformation,Divestitures and separations,spin-off*,3
+Commodity and Input Prices,Agricultural commodities,juice concentrate*,3
+Financial Resilience,Counterparty risk,bank failure*,3
+Climate and Environment,"Nature, water and waste",wastewater,3
+Strategic Transactions and Transformation,Strategy execution,strategic priorit*,3
+Trade,Imports and exports,importation,3
+Operations and Supply Chain,Manufacturing,processing plant*,3
+Commodity and Input Prices,Agricultural commodities,butter,3
+Consumer Preferences and Health Trends,GLP-1 and weight-loss drugs,weight loss medication*,2
+Consumer Preferences and Health Trends,GLP-1 and weight-loss drugs,weight-loss medication*,2
+"Customers, Retail and Distribution Channels",Retail consolidation and bargaining power,inventory level*,2
+"Customers, Retail and Distribution Channels",Retail consolidation and bargaining power,retailer inventor*,2
+Operations and Supply Chain,Logistics,trucking,2
+Governance and Shareholder Structure,Activism and control,activist investor*,2
+Governance and Shareholder Structure,Activism and control,proxy contest*,2
+Human Capital and Labor,Talent and key personnel,retention of key,2
+Regulation and Legal,"Food, nutrition and ingredient regulation",maha,2
+Pandemics and Public Health,Public health measures,health crisis,2
+Commodity and Input Prices,Hedging,mark-to-market,2
+Human Rights and Social Issues,Labor rights in supply chain,uyghur forced labor prevention act,2
+Commodity and Input Prices,Energy and transport costs,logistics cost*,2
+Governance and Shareholder Structure,Stock price and listing,trading price,2
+Strategic Transactions and Transformation,Restructuring and cost programs,plant closure*,2
+Commodity and Input Prices,Packaging materials,packaging cost*,2
+Commodity and Input Prices,Agricultural commodities,orange juice,2
+AI and Technological Change,Automation and digital transformation,digital capabilit*,2
+Consumer Preferences and Health Trends,Health and wellness,processed food*,2
+Pandemics and Public Health,Public health measures,lockdown*,2
+Geopolitics,Sanctions,embargo*,2
+"Product Safety, Quality and Liability",Contamination and hazards,food-borne illness*,2
+"Product Safety, Quality and Liability",Contamination and hazards,foreign object*,2
+Financial Resilience,Insurance,insurance coverage,2
+Operations and Supply Chain,Logistics,ports,2
+Regulation and Legal,General regulation,executive order*,1
+Financial Resilience,Losses and going concern,dilution,1
+Commodity and Input Prices,Packaging materials,tinplate,1
+Regulation and Legal,"Food, nutrition and ingredient regulation",make america healthy again,1
+Regulation and Legal,"Food, nutrition and ingredient regulation",synthetic dye*,1
+Governance and Shareholder Structure,Internal controls,restatement*,1
+Climate and Environment,Sustainability disclosure rules,climate disclosure*,1
+Strategic Transactions and Transformation,Strategy execution,failure to execute,1
+Financial Resilience,Shareholder returns,buyback*,1
+Consumer Preferences and Health Trends,Health and wellness,ultra-processed,1
+Pandemics and Public Health,Pandemics and outbreaks,infectious disease*,1
+Agricultural and Biological Hazards,Crops and harvests,harvest*,1
+AI and Technological Change,Automation and digital transformation,digitization,1
+Reputation and Brand,Stakeholder expectations,corporate responsibility,1
+Reputation and Brand,Stakeholder expectations,social responsibility,1
+Geopolitics,Specific regions,venezuela,1
+Tax,Tax law changes,one big beautiful bill,1
+Pandemics and Public Health,Public health measures,stay-at-home,1
