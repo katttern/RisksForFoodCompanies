@@ -30,6 +30,7 @@ STATE = OUT / "state.json"
 STATE1 = OUT / "state_stage1.json"     # знімок після Етапу 1: extract завжди стартує з нього
 XLSX = OUT / "Table1_reconciled.xlsx"
 YEARS = range(2021, 2026)
+LENGTH_CHANGE_FLAG = 0.15   # позначати Item 1A, довжина якого змінилась більш ніж на 15% проти попереднього FY
 ACC_RE = re.compile(r"\d{10}-\d{2}-\d{6}")
 FIELDS = ["Fiscal Year End", "Filing Date", "Accession No.", "Link"]   # звіряються з API
 FORMS = {"10-K", "10-K/A", "10-K405", "10-KT", "10-KT/A", "NT 10-K", "NT 10-K/A"}
@@ -473,7 +474,10 @@ def find_item1a(text):
 
 
 def nwords(t):
-    return len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'’\-]*", t))
+    """Words рахуються функціями classify.py (normalize + count_words), щоб число в реєстрі
+    збігалось зі знаменником «згадок на 1000 слів» у Таблиці 2."""
+    from classify import count_words, normalize
+    return count_words(normalize(t))
 
 
 def find_auditor(text):
@@ -561,7 +565,7 @@ def cmd_extract(a):
         if res["words"] and p:
             ch = (res["words"] - p) / p
             change = f"{ch:+.0%}"
-            if abs(ch) > 0.40:
+            if abs(ch) > LENGTH_CHANGE_FLAG:
                 flags.append(f"зміна довжини {ch:+.0%} проти FY{fy - 1} ({p} → {res['words']})")
         prev[tk] = res["words"] or None
         old_status = r["Item 1A Status"]

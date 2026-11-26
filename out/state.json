@@ -32,7 +32,7 @@
    "File": "item1a/CAG_FY2021_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 7748,
+   "Words": 7737,
    "Flags": ""
   },
   {
@@ -67,7 +67,7 @@
    "File": "item1a/CAG_FY2022_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 8536,
+   "Words": 8524,
    "Flags": ""
   },
   {
@@ -102,7 +102,7 @@
    "File": "item1a/CAG_FY2023_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 8979,
+   "Words": 8963,
    "Flags": ""
   },
   {
@@ -137,7 +137,7 @@
    "File": "item1a/CAG_FY2024_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 9450,
+   "Words": 9438,
    "Flags": ""
   },
   {
@@ -172,7 +172,7 @@
    "File": "item1a/CAG_FY2025_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 9898,
+   "Words": 9887,
    "Flags": ""
   },
   {
@@ -207,7 +207,7 @@
    "File": "item1a/CPB_FY2021_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 5866,
+   "Words": 5858,
    "Flags": ""
   },
   {
@@ -242,7 +242,7 @@
    "File": "item1a/CPB_FY2022_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 6281,
+   "Words": 6268,
    "Flags": ""
   },
   {
@@ -277,7 +277,7 @@
    "File": "item1a/CPB_FY2023_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 6824,
+   "Words": 6809,
    "Flags": ""
   },
   {
@@ -312,7 +312,7 @@
    "File": "item1a/CPB_FY2024_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 7126,
+   "Words": 7111,
    "Flags": ""
   },
   {
@@ -347,7 +347,7 @@
    "File": "item1a/CPB_FY2025_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 7268,
+   "Words": 7246,
    "Flags": ""
   },
   {
@@ -382,7 +382,7 @@
    "File": "item1a/GIS_FY2021_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 4883,
+   "Words": 4879,
    "Flags": ""
   },
   {
@@ -418,7 +418,7 @@
    "File": "item1a/GIS_FY2022_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 5069,
+   "Words": 5062,
    "Flags": ""
   },
   {
@@ -453,8 +453,8 @@
    "File": "item1a/GIS_FY2023_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 4172,
-   "Flags": ""
+   "Words": 4167,
+   "Flags": "зміна довжини -18% проти FY2022 (5062 → 4167)"
   },
   {
    "Company": "General Mills, Inc.",
@@ -488,7 +488,7 @@
    "File": "item1a/GIS_FY2024_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 4174,
+   "Words": 4169,
    "Flags": ""
   },
   {
@@ -523,7 +523,7 @@
    "File": "item1a/GIS_FY2025_item1a.txt",
    "Auditor (10-K)": "KPMG LLP",
    "Big Four (10-K)": "Так (KPMG)",
-   "Words": 4369,
+   "Words": 4363,
    "Flags": ""
   },
   {
@@ -558,7 +558,7 @@
    "File": "item1a/HSY_FY2021_item1a.txt",
    "Auditor (10-K)": "ERNST & YOUNG LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 4592,
+   "Words": 4588,
    "Flags": ""
   },
   {
@@ -593,7 +593,7 @@
    "File": "item1a/HSY_FY2022_item1a.txt",
    "Auditor (10-K)": "ERNST & YOUNG LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 4165,
+   "Words": 4160,
    "Flags": ""
   },
   {
@@ -628,7 +628,7 @@
    "File": "item1a/HSY_FY2023_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 4637,
+   "Words": 4629,
    "Flags": ""
   },
   {
@@ -663,7 +663,7 @@
    "File": "item1a/HSY_FY2024_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 4718,
+   "Words": 4707,
    "Flags": ""
   },
   {
@@ -698,7 +698,7 @@
    "File": "item1a/HSY_FY2025_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 4756,
+   "Words": 4745,
    "Flags": ""
   },
   {
@@ -733,7 +733,7 @@
    "File": "item1a/KHC_FY2021_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 11745,
+   "Words": 11726,
    "Flags": ""
   },
   {
@@ -768,7 +768,7 @@
    "File": "item1a/KHC_FY2022_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 11514,
+   "Words": 11498,
    "Flags": ""
   },
   {
@@ -803,7 +803,7 @@
    "File": "item1a/KHC_FY2023_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 12438,
+   "Words": 12415,
    "Flags": ""
   },
   {
@@ -838,7 +838,7 @@
    "File": "item1a/KHC_FY2024_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 12695,
+   "Words": 12668,
    "Flags": ""
   },
   {
@@ -873,7 +873,7 @@
    "File": "item1a/KHC_FY2025_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 13295,
+   "Words": 13269,
    "Flags": ""
   },
   {
@@ -908,7 +908,7 @@
    "File": "item1a/KO_FY2021_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 12787,
+   "Words": 12765,
    "Flags": ""
   },
   {
@@ -943,7 +943,7 @@
    "File": "item1a/KO_FY2022_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 12817,
+   "Words": 12796,
    "Flags": ""
   },
   {
@@ -978,7 +978,7 @@
    "File": "item1a/KO_FY2023_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 13111,
+   "Words": 13090,
    "Flags": ""
   },
   {
@@ -1013,7 +1013,7 @@
    "File": "item1a/KO_FY2024_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 13326,
+   "Words": 13305,
    "Flags": ""
   },
   {
@@ -1048,7 +1048,7 @@
    "File": "item1a/KO_FY2025_item1a.txt",
    "Auditor (10-K)": "Ernst & Young LLP",
    "Big Four (10-K)": "Так (EY)",
-   "Words": 13542,
+   "Words": 13516,
    "Flags": ""
   },
   {
@@ -1083,7 +1083,7 @@
    "File": "item1a/MDLZ_FY2021_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 11013,
+   "Words": 10980,
    "Flags": ""
   },
   {
@@ -1118,7 +1118,7 @@
    "File": "item1a/MDLZ_FY2022_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 11914,
+   "Words": 11891,
    "Flags": ""
   },
   {
@@ -1153,7 +1153,7 @@
    "File": "item1a/MDLZ_FY2023_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 12107,
+   "Words": 12085,
    "Flags": ""
   },
   {
@@ -1188,7 +1188,7 @@
    "File": "item1a/MDLZ_FY2024_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 12317,
+   "Words": 12286,
    "Flags": ""
   },
   {
@@ -1223,7 +1223,7 @@
    "File": "item1a/MDLZ_FY2025_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 11846,
+   "Words": 11816,
    "Flags": ""
   },
   {
@@ -1258,7 +1258,7 @@
    "File": "item1a/TSN_FY2021_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 9135,
+   "Words": 9122,
    "Flags": ""
   },
   {
@@ -1293,7 +1293,7 @@
    "File": "item1a/TSN_FY2022_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 9716,
+   "Words": 9697,
    "Flags": ""
   },
   {
@@ -1329,7 +1329,7 @@
    "File": "item1a/TSN_FY2023_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 9659,
+   "Words": 9642,
    "Flags": ""
   },
   {
@@ -1364,8 +1364,8 @@
    "File": "item1a/TSN_FY2024_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 7338,
-   "Flags": ""
+   "Words": 7324,
+   "Flags": "зміна довжини -24% проти FY2023 (9642 → 7324)"
   },
   {
    "Company": "Tyson Foods, Inc.",
@@ -1399,7 +1399,7 @@
    "File": "item1a/TSN_FY2025_item1a.txt",
    "Auditor (10-K)": "PricewaterhouseCoopers LLP",
    "Big Four (10-K)": "Так (PwC)",
-   "Words": 7521,
+   "Words": 7507,
    "Flags": ""
   }
  ],

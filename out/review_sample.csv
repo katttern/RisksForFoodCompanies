@@ -1,9 +1,9 @@
 ﻿Ticker,Fiscal Year,Company,EPE,Reason,Flags,Words,File,Link
-CAG,2025,"Conagra Brands, Inc.",EPE-1,найновіший звіт (позначок немає),,9898,item1a/CAG_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/23217/000155837025009180/tmb-20250525x10k.htm
-CPB,2025,The Campbell's Company (Campbell Soup Co),EPE-2,найновіший звіт (позначок немає),,7268,item1a/CPB_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/16732/000001673225000112/cpb-20250803.htm
-GIS,2025,"General Mills, Inc.",EPE-1,найновіший звіт (позначок немає),,4369,item1a/GIS_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/40704/000119312525147079/d938443d10k.htm
-HSY,2025,The Hershey Company,EPE-2,найновіший звіт (позначок немає),,4756,item1a/HSY_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
-KHC,2025,The Kraft Heinz Company,EPE-3,найновіший звіт (позначок немає),,13295,item1a/KHC_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm
-KO,2025,The Coca-Cola Company,EPE-1,найновіший звіт (позначок немає),,13542,item1a/KO_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm
-MDLZ,2025,"Mondelēz International, Inc.",EPE-2,найновіший звіт (позначок немає),,11846,item1a/MDLZ_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm
-TSN,2025,"Tyson Foods, Inc.",EPE-3,найновіший звіт (позначок немає),,7521,item1a/TSN_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/100493/000010049325000095/tsn-20250927.htm
+CAG,2025,"Conagra Brands, Inc.",EPE-1,найновіший звіт (позначок немає),,9887,item1a/CAG_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/23217/000155837025009180/tmb-20250525x10k.htm
+CPB,2025,The Campbell's Company (Campbell Soup Co),EPE-2,найновіший звіт (позначок немає),,7246,item1a/CPB_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/16732/000001673225000112/cpb-20250803.htm
+GIS,2023,"General Mills, Inc.",EPE-1,є позначки,зміна довжини -18% проти FY2022 (5062 → 4167),4167,item1a/GIS_FY2023_item1a.txt,https://www.sec.gov/Archives/edgar/data/40704/000119312523177500/d523469d10k.htm
+HSY,2025,The Hershey Company,EPE-2,найновіший звіт (позначок немає),,4745,item1a/HSY_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm
+KHC,2025,The Kraft Heinz Company,EPE-3,найновіший звіт (позначок немає),,13269,item1a/KHC_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/1637459/000163745926000009/khc-20251227.htm
+KO,2025,The Coca-Cola Company,EPE-1,найновіший звіт (позначок немає),,13516,item1a/KO_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm
+MDLZ,2025,"Mondelēz International, Inc.",EPE-2,найновіший звіт (позначок немає),,11816,item1a/MDLZ_FY2025_item1a.txt,https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/mdlz-20251231.htm
+TSN,2024,"Tyson Foods, Inc.",EPE-3,є позначки,зміна довжини -24% проти FY2023 (9642 → 7324),7324,item1a/TSN_FY2024_item1a.txt,https://www.sec.gov/Archives/edgar/data/100493/000010049324000119/tsn-20240928.htm
